@@ -1,0 +1,4862 @@
+[
+  {
+    "id": "CR001",
+    "campaign_id": "C101",
+    "channel": "ocean",
+    "title": "主播临门一脚倒计时",
+    "format": "竖版短视频",
+    "series": [
+      {
+        "day_ago": 14,
+        "ctr": 0.01777,
+        "freq": 1.862,
+        "spend": 4451.71,
+        "clicks": 1409,
+        "conv": 63,
+        "cvr": 0.04471
+      },
+      {
+        "day_ago": 13,
+        "ctr": 0.02006,
+        "freq": 2.167,
+        "spend": 3896.71,
+        "clicks": 1182,
+        "conv": 44,
+        "cvr": 0.03723
+      },
+      {
+        "day_ago": 12,
+        "ctr": 0.02001,
+        "freq": 1.855,
+        "spend": 2129.19,
+        "clicks": 462,
+        "conv": 24,
+        "cvr": 0.05195
+      },
+      {
+        "day_ago": 11,
+        "ctr": 0.01859,
+        "freq": 2.081,
+        "spend": 3060.0,
+        "clicks": 925,
+        "conv": 42,
+        "cvr": 0.04541
+      },
+      {
+        "day_ago": 10,
+        "ctr": 0.01902,
+        "freq": 2.309,
+        "spend": 4016.14,
+        "clicks": 894,
+        "conv": 51,
+        "cvr": 0.05705
+      },
+      {
+        "day_ago": 9,
+        "ctr": 0.019,
+        "freq": 1.981,
+        "spend": 1839.12,
+        "clicks": 404,
+        "conv": 13,
+        "cvr": 0.03218
+      },
+      {
+        "day_ago": 8,
+        "ctr": 0.01917,
+        "freq": 2.31,
+        "spend": 2392.25,
+        "clicks": 562,
+        "conv": 19,
+        "cvr": 0.03381
+      },
+      {
+        "day_ago": 7,
+        "ctr": 0.01905,
+        "freq": 2.156,
+        "spend": 3648.83,
+        "clicks": 925,
+        "conv": 39,
+        "cvr": 0.04216
+      },
+      {
+        "day_ago": 6,
+        "ctr": 0.01872,
+        "freq": 1.834,
+        "spend": 2274.62,
+        "clicks": 592,
+        "conv": 27,
+        "cvr": 0.04561
+      },
+      {
+        "day_ago": 5,
+        "ctr": 0.0192,
+        "freq": 1.529,
+        "spend": 4848.81,
+        "clicks": 1144,
+        "conv": 54,
+        "cvr": 0.0472
+      },
+      {
+        "day_ago": 4,
+        "ctr": 0.01817,
+        "freq": 2.068,
+        "spend": 4277.76,
+        "clicks": 1449,
+        "conv": 66,
+        "cvr": 0.04555
+      },
+      {
+        "day_ago": 3,
+        "ctr": 0.02051,
+        "freq": 2.089,
+        "spend": 4077.56,
+        "clicks": 1044,
+        "conv": 51,
+        "cvr": 0.04885
+      },
+      {
+        "day_ago": 2,
+        "ctr": 0.01985,
+        "freq": 2.1,
+        "spend": 4673.2,
+        "clicks": 954,
+        "conv": 44,
+        "cvr": 0.04612
+      },
+      {
+        "day_ago": 1,
+        "ctr": 0.01805,
+        "freq": 2.456,
+        "spend": 2648.13,
+        "clicks": 919,
+        "conv": 48,
+        "cvr": 0.05223
+      }
+    ]
+  },
+  {
+    "id": "CR002",
+    "campaign_id": "C101",
+    "channel": "ocean",
+    "title": "爆品专场机制拆解",
+    "format": "图文卡片",
+    "series": [
+      {
+        "day_ago": 14,
+        "ctr": 0.0183,
+        "freq": 1.628,
+        "spend": 5124.97,
+        "clicks": 1321,
+        "conv": 50,
+        "cvr": 0.03785
+      },
+      {
+        "day_ago": 13,
+        "ctr": 0.01762,
+        "freq": 2.18,
+        "spend": 4386.2,
+        "clicks": 1180,
+        "conv": 68,
+        "cvr": 0.05763
+      },
+      {
+        "day_ago": 12,
+        "ctr": 0.01826,
+        "freq": 1.674,
+        "spend": 4805.17,
+        "clicks": 1200,
+        "conv": 52,
+        "cvr": 0.04333
+      },
+      {
+        "day_ago": 11,
+        "ctr": 0.01724,
+        "freq": 2.187,
+        "spend": 4713.02,
+        "clicks": 1569,
+        "conv": 73,
+        "cvr": 0.04653
+      },
+      {
+        "day_ago": 10,
+        "ctr": 0.01791,
+        "freq": 2.134,
+        "spend": 5078.94,
+        "clicks": 1749,
+        "conv": 96,
+        "cvr": 0.05489
+      },
+      {
+        "day_ago": 9,
+        "ctr": 0.01716,
+        "freq": 2.209,
+        "spend": 2218.87,
+        "clicks": 474,
+        "conv": 22,
+        "cvr": 0.04641
+      },
+      {
+        "day_ago": 8,
+        "ctr": 0.01855,
+        "freq": 1.703,
+        "spend": 3254.35,
+        "clicks": 925,
+        "conv": 52,
+        "cvr": 0.05622
+      },
+      {
+        "day_ago": 7,
+        "ctr": 0.01761,
+        "freq": 1.516,
+        "spend": 2918.36,
+        "clicks": 755,
+        "conv": 31,
+        "cvr": 0.04106
+      },
+      {
+        "day_ago": 6,
+        "ctr": 0.01831,
+        "freq": 2.351,
+        "spend": 4604.29,
+        "clicks": 1508,
+        "conv": 48,
+        "cvr": 0.03183
+      },
+      {
+        "day_ago": 5,
+        "ctr": 0.01755,
+        "freq": 2.318,
+        "spend": 2822.36,
+        "clicks": 552,
+        "conv": 21,
+        "cvr": 0.03804
+      },
+      {
+        "day_ago": 4,
+        "ctr": 0.01946,
+        "freq": 1.973,
+        "spend": 3039.6,
+        "clicks": 708,
+        "conv": 27,
+        "cvr": 0.03814
+      },
+      {
+        "day_ago": 3,
+        "ctr": 0.01715,
+        "freq": 1.761,
+        "spend": 3334.09,
+        "clicks": 1020,
+        "conv": 55,
+        "cvr": 0.05392
+      },
+      {
+        "day_ago": 2,
+        "ctr": 0.01945,
+        "freq": 1.923,
+        "spend": 2965.88,
+        "clicks": 880,
+        "conv": 35,
+        "cvr": 0.03977
+      },
+      {
+        "day_ago": 1,
+        "ctr": 0.018,
+        "freq": 2.416,
+        "spend": 2425.29,
+        "clicks": 652,
+        "conv": 19,
+        "cvr": 0.02914
+      }
+    ]
+  },
+  {
+    "id": "CR003",
+    "campaign_id": "C101",
+    "channel": "ocean",
+    "title": "老客回购专享价",
+    "format": "直播切片",
+    "series": [
+      {
+        "day_ago": 14,
+        "ctr": 0.01898,
+        "freq": 1.541,
+        "spend": 4951.63,
+        "clicks": 1451,
+        "conv": 67,
+        "cvr": 0.04618
+      },
+      {
+        "day_ago": 13,
+        "ctr": 0.01982,
+        "freq": 1.898,
+        "spend": 3482.67,
+        "clicks": 912,
+        "conv": 37,
+        "cvr": 0.04057
+      },
+      {
+        "day_ago": 12,
+        "ctr": 0.01829,
+        "freq": 2.033,
+        "spend": 1888.35,
+        "clicks": 393,
+        "conv": 12,
+        "cvr": 0.03053
+      },
+      {
+        "day_ago": 11,
+        "ctr": 0.01759,
+        "freq": 2.269,
+        "spend": 2772.35,
+        "clicks": 578,
+        "conv": 18,
+        "cvr": 0.03114
+      },
+      {
+        "day_ago": 10,
+        "ctr": 0.01768,
+        "freq": 2.454,
+        "spend": 2633.02,
+        "clicks": 567,
+        "conv": 23,
+        "cvr": 0.04056
+      },
+      {
+        "day_ago": 9,
+        "ctr": 0.01697,
+        "freq": 2.599,
+        "spend": 3575.26,
+        "clicks": 902,
+        "conv": 46,
+        "cvr": 0.051
+      },
+      {
+        "day_ago": 8,
+        "ctr": 0.01553,
+        "freq": 2.883,
+        "spend": 5013.6,
+        "clicks": 999,
+        "conv": 28,
+        "cvr": 0.02803
+      },
+      {
+        "day_ago": 7,
+        "ctr": 0.0157,
+        "freq": 3.017,
+        "spend": 3779.67,
+        "clicks": 757,
+        "conv": 24,
+        "cvr": 0.0317
+      },
+      {
+        "day_ago": 6,
+        "ctr": 0.01424,
+        "freq": 3.242,
+        "spend": 4477.57,
+        "clicks": 1194,
+        "conv": 46,
+        "cvr": 0.03853
+      },
+      {
+        "day_ago": 5,
+        "ctr": 0.0138,
+        "freq": 3.355,
+        "spend": 5109.47,
+        "clicks": 1418,
+        "conv": 46,
+        "cvr": 0.03244
+      },
+      {
+        "day_ago": 4,
+        "ctr": 0.0124,
+        "freq": 3.521,
+        "spend": 2789.67,
+        "clicks": 675,
+        "conv": 32,
+        "cvr": 0.04741
+      },
+      {
+        "day_ago": 3,
+        "ctr": 0.01273,
+        "freq": 3.875,
+        "spend": 5015.14,
+        "clicks": 1123,
+        "conv": 42,
+        "cvr": 0.0374
+      },
+      {
+        "day_ago": 2,
+        "ctr": 0.01136,
+        "freq": 3.976,
+        "spend": 4885.78,
+        "clicks": 973,
+        "conv": 45,
+        "cvr": 0.04625
+      },
+      {
+        "day_ago": 1,
+        "ctr": 0.01077,
+        "freq": 4.196,
+        "spend": 3339.44,
+        "clicks": 646,
+        "conv": 23,
+        "cvr": 0.0356
+      }
+    ]
+  },
+  {
+    "id": "CR004",
+    "campaign_id": "C102",
+    "channel": "ocean",
+    "title": "实验室成分实测对比",
+    "format": "竖版短视频",
+    "series": [
+      {
+        "day_ago": 14,
+        "ctr": 0.03244,
+        "freq": 2.052,
+        "spend": 4805.08,
+        "clicks": 1468,
+        "conv": 47,
+        "cvr": 0.03202
+      },
+      {
+        "day_ago": 13,
+        "ctr": 0.03253,
+        "freq": 2.087,
+        "spend": 1973.59,
+        "clicks": 464,
+        "conv": 14,
+        "cvr": 0.03017
+      },
+      {
+        "day_ago": 12,
+        "ctr": 0.03395,
+        "freq": 2.142,
+        "spend": 3849.99,
+        "clicks": 962,
+        "conv": 41,
+        "cvr": 0.04262
+      },
+      {
+        "day_ago": 11,
+        "ctr": 0.03296,
+        "freq": 1.644,
+        "spend": 3856.96,
+        "clicks": 743,
+        "conv": 34,
+        "cvr": 0.04576
+      },
+      {
+        "day_ago": 10,
+        "ctr": 0.03479,
+        "freq": 1.765,
+        "spend": 3463.51,
+        "clicks": 718,
+        "conv": 37,
+        "cvr": 0.05153
+      },
+      {
+        "day_ago": 9,
+        "ctr": 0.03078,
+        "freq": 1.949,
+        "spend": 4712.87,
+        "clicks": 1328,
+        "conv": 49,
+        "cvr": 0.0369
+      },
+      {
+        "day_ago": 8,
+        "ctr": 0.03428,
+        "freq": 2.293,
+        "spend": 2057.95,
+        "clicks": 428,
+        "conv": 12,
+        "cvr": 0.02804
+      },
+      {
+        "day_ago": 7,
+        "ctr": 0.0339,
+        "freq": 2.394,
+        "spend": 3239.23,
+        "clicks": 1117,
+        "conv": 43,
+        "cvr": 0.0385
+      },
+      {
+        "day_ago": 6,
+        "ctr": 0.03443,
+        "freq": 1.442,
+        "spend": 2730.53,
+        "clicks": 817,
+        "conv": 38,
+        "cvr": 0.04651
+      },
+      {
+        "day_ago": 5,
+        "ctr": 0.03119,
+        "freq": 2.096,
+        "spend": 3267.81,
+        "clicks": 937,
+        "conv": 46,
+        "cvr": 0.04909
+      },
+      {
+        "day_ago": 4,
+        "ctr": 0.03309,
+        "freq": 2.134,
+        "spend": 3782.38,
+        "clicks": 991,
+        "conv": 29,
+        "cvr": 0.02926
+      },
+      {
+        "day_ago": 3,
+        "ctr": 0.03202,
+        "freq": 1.671,
+        "spend": 3973.66,
+        "clicks": 792,
+        "conv": 28,
+        "cvr": 0.03535
+      },
+      {
+        "day_ago": 2,
+        "ctr": 0.03247,
+        "freq": 1.927,
+        "spend": 3622.46,
+        "clicks": 1155,
+        "conv": 63,
+        "cvr": 0.05455
+      },
+      {
+        "day_ago": 1,
+        "ctr": 0.03105,
+        "freq": 2.313,
+        "spend": 3986.89,
+        "clicks": 1136,
+        "conv": 58,
+        "cvr": 0.05106
+      }
+    ]
+  },
+  {
+    "id": "CR005",
+    "campaign_id": "C102",
+    "channel": "ocean",
+    "title": "28天肤感打卡日记",
+    "format": "图文卡片",
+    "series": [
+      {
+        "day_ago": 14,
+        "ctr": 0.03258,
+        "freq": 1.569,
+        "spend": 5187.82,
+        "clicks": 1384,
+        "conv": 79,
+        "cvr": 0.05708
+      },
+      {
+        "day_ago": 13,
+        "ctr": 0.03094,
+        "freq": 1.864,
+        "spend": 4110.86,
+        "clicks": 837,
+        "conv": 46,
+        "cvr": 0.05496
+      },
+      {
+        "day_ago": 12,
+        "ctr": 0.03025,
+        "freq": 1.981,
+        "spend": 2852.0,
+        "clicks": 577,
+        "conv": 27,
+        "cvr": 0.04679
+      },
+      {
+        "day_ago": 11,
+        "ctr": 0.02999,
+        "freq": 2.238,
+        "spend": 4310.47,
+        "clicks": 1024,
+        "conv": 49,
+        "cvr": 0.04785
+      },
+      {
+        "day_ago": 10,
+        "ctr": 0.02683,
+        "freq": 2.488,
+        "spend": 4265.21,
+        "clicks": 873,
+        "conv": 35,
+        "cvr": 0.04009
+      },
+      {
+        "day_ago": 9,
+        "ctr": 0.02643,
+        "freq": 2.542,
+        "spend": 1947.38,
+        "clicks": 483,
+        "conv": 26,
+        "cvr": 0.05383
+      },
+      {
+        "day_ago": 8,
+        "ctr": 0.02568,
+        "freq": 2.802,
+        "spend": 3959.74,
+        "clicks": 825,
+        "conv": 44,
+        "cvr": 0.05333
+      },
+      {
+        "day_ago": 7,
+        "ctr": 0.02458,
+        "freq": 3.065,
+        "spend": 2623.68,
+        "clicks": 586,
+        "conv": 24,
+        "cvr": 0.04096
+      },
+      {
+        "day_ago": 6,
+        "ctr": 0.02292,
+        "freq": 3.222,
+        "spend": 4990.43,
+        "clicks": 1022,
+        "conv": 45,
+        "cvr": 0.04403
+      },
+      {
+        "day_ago": 5,
+        "ctr": 0.02182,
+        "freq": 3.439,
+        "spend": 2441.36,
+        "clicks": 483,
+        "conv": 17,
+        "cvr": 0.0352
+      },
+      {
+        "day_ago": 4,
+        "ctr": 0.02119,
+        "freq": 3.617,
+        "spend": 4294.61,
+        "clicks": 1330,
+        "conv": 49,
+        "cvr": 0.03684
+      },
+      {
+        "day_ago": 3,
+        "ctr": 0.01884,
+        "freq": 3.88,
+        "spend": 3825.89,
+        "clicks": 977,
+        "conv": 43,
+        "cvr": 0.04401
+      },
+      {
+        "day_ago": 2,
+        "ctr": 0.01868,
+        "freq": 3.908,
+        "spend": 2853.96,
+        "clicks": 569,
+        "conv": 27,
+        "cvr": 0.04745
+      },
+      {
+        "day_ago": 1,
+        "ctr": 0.01728,
+        "freq": 4.109,
+        "spend": 2948.98,
+        "clicks": 726,
+        "conv": 41,
+        "cvr": 0.05647
+      }
+    ]
+  },
+  {
+    "id": "CR006",
+    "campaign_id": "C102",
+    "channel": "ocean",
+    "title": "油皮夏季清爽挑战",
+    "format": "直播切片",
+    "series": [
+      {
+        "day_ago": 14,
+        "ctr": 0.02966,
+        "freq": 1.631,
+        "spend": 2873.97,
+        "clicks": 621,
+        "conv": 34,
+        "cvr": 0.05475
+      },
+      {
+        "day_ago": 13,
+        "ctr": 0.02853,
+        "freq": 1.899,
+        "spend": 4646.65,
+        "clicks": 915,
+        "conv": 47,
+        "cvr": 0.05137
+      },
+      {
+        "day_ago": 12,
+        "ctr": 0.03021,
+        "freq": 2.087,
+        "spend": 5136.11,
+        "clicks": 1009,
+        "conv": 32,
+        "cvr": 0.03171
+      },
+      {
+        "day_ago": 11,
+        "ctr": 0.02779,
+        "freq": 2.13,
+        "spend": 5098.88,
+        "clicks": 1609,
+        "conv": 68,
+        "cvr": 0.04226
+      },
+      {
+        "day_ago": 10,
+        "ctr": 0.02922,
+        "freq": 2.391,
+        "spend": 1826.62,
+        "clicks": 362,
+        "conv": 18,
+        "cvr": 0.04972
+      },
+      {
+        "day_ago": 9,
+        "ctr": 0.02703,
+        "freq": 2.545,
+        "spend": 2614.91,
+        "clicks": 656,
+        "conv": 28,
+        "cvr": 0.04268
+      },
+      {
+        "day_ago": 8,
+        "ctr": 0.02651,
+        "freq": 2.714,
+        "spend": 2009.84,
+        "clicks": 534,
+        "conv": 18,
+        "cvr": 0.03371
+      },
+      {
+        "day_ago": 7,
+        "ctr": 0.02612,
+        "freq": 2.929,
+        "spend": 3194.11,
+        "clicks": 763,
+        "conv": 35,
+        "cvr": 0.04587
+      },
+      {
+        "day_ago": 6,
+        "ctr": 0.02588,
+        "freq": 3.257,
+        "spend": 4309.73,
+        "clicks": 1333,
+        "conv": 76,
+        "cvr": 0.05701
+      },
+      {
+        "day_ago": 5,
+        "ctr": 0.02516,
+        "freq": 3.391,
+        "spend": 3250.44,
+        "clicks": 644,
+        "conv": 22,
+        "cvr": 0.03416
+      },
+      {
+        "day_ago": 4,
+        "ctr": 0.02417,
+        "freq": 3.638,
+        "spend": 3427.99,
+        "clicks": 677,
+        "conv": 33,
+        "cvr": 0.04874
+      },
+      {
+        "day_ago": 3,
+        "ctr": 0.02412,
+        "freq": 3.715,
+        "spend": 2067.11,
+        "clicks": 719,
+        "conv": 23,
+        "cvr": 0.03199
+      },
+      {
+        "day_ago": 2,
+        "ctr": 0.02305,
+        "freq": 4.006,
+        "spend": 3634.81,
+        "clicks": 806,
+        "conv": 38,
+        "cvr": 0.04715
+      },
+      {
+        "day_ago": 1,
+        "ctr": 0.02126,
+        "freq": 4.231,
+        "spend": 5017.16,
+        "clicks": 1044,
+        "conv": 52,
+        "cvr": 0.04981
+      }
+    ]
+  },
+  {
+    "id": "CR007",
+    "campaign_id": "C201",
+    "channel": "tencent",
+    "title": "高知女性通勤护肤vlog",
+    "format": "竖版短视频",
+    "series": [
+      {
+        "day_ago": 14,
+        "ctr": 0.02665,
+        "freq": 1.763,
+        "spend": 4477.41,
+        "clicks": 1264,
+        "conv": 37,
+        "cvr": 0.02927
+      },
+      {
+        "day_ago": 13,
+        "ctr": 0.02982,
+        "freq": 1.849,
+        "spend": 4551.64,
+        "clicks": 1354,
+        "conv": 61,
+        "cvr": 0.04505
+      },
+      {
+        "day_ago": 12,
+        "ctr": 0.02745,
+        "freq": 2.237,
+        "spend": 5067.57,
+        "clicks": 1686,
+        "conv": 57,
+        "cvr": 0.03381
+      },
+      {
+        "day_ago": 11,
+        "ctr": 0.02965,
+        "freq": 1.734,
+        "spend": 3763.31,
+        "clicks": 1236,
+        "conv": 56,
+        "cvr": 0.04531
+      },
+      {
+        "day_ago": 10,
+        "ctr": 0.03036,
+        "freq": 2.101,
+        "spend": 4267.99,
+        "clicks": 1386,
+        "conv": 40,
+        "cvr": 0.02886
+      },
+      {
+        "day_ago": 9,
+        "ctr": 0.02726,
+        "freq": 2.37,
+        "spend": 2583.22,
+        "clicks": 517,
+        "conv": 27,
+        "cvr": 0.05222
+      },
+      {
+        "day_ago": 8,
+        "ctr": 0.02856,
+        "freq": 1.638,
+        "spend": 3386.41,
+        "clicks": 923,
+        "conv": 49,
+        "cvr": 0.05309
+      },
+      {
+        "day_ago": 7,
+        "ctr": 0.03083,
+        "freq": 1.822,
+        "spend": 4089.23,
+        "clicks": 1343,
+        "conv": 64,
+        "cvr": 0.04765
+      },
+      {
+        "day_ago": 6,
+        "ctr": 0.03003,
+        "freq": 1.575,
+        "spend": 4716.83,
+        "clicks": 1318,
+        "conv": 49,
+        "cvr": 0.03718
+      },
+      {
+        "day_ago": 5,
+        "ctr": 0.02666,
+        "freq": 1.846,
+        "spend": 4154.23,
+        "clicks": 1339,
+        "conv": 48,
+        "cvr": 0.03585
+      },
+      {
+        "day_ago": 4,
+        "ctr": 0.02844,
+        "freq": 2.418,
+        "spend": 4170.57,
+        "clicks": 1315,
+        "conv": 48,
+        "cvr": 0.0365
+      },
+      {
+        "day_ago": 3,
+        "ctr": 0.02653,
+        "freq": 2.089,
+        "spend": 1855.14,
+        "clicks": 365,
+        "conv": 11,
+        "cvr": 0.03014
+      },
+      {
+        "day_ago": 2,
+        "ctr": 0.03098,
+        "freq": 1.479,
+        "spend": 1912.71,
+        "clicks": 383,
+        "conv": 10,
+        "cvr": 0.02611
+      },
+      {
+        "day_ago": 1,
+        "ctr": 0.02825,
+        "freq": 1.453,
+        "spend": 4571.41,
+        "clicks": 1065,
+        "conv": 32,
+        "cvr": 0.03005
+      }
+    ]
+  },
+  {
+    "id": "CR008",
+    "campaign_id": "C201",
+    "channel": "tencent",
+    "title": "朋友圈限定礼盒开箱",
+    "format": "图文卡片",
+    "series": [
+      {
+        "day_ago": 14,
+        "ctr": 0.03474,
+        "freq": 2.059,
+        "spend": 3241.24,
+        "clicks": 876,
+        "conv": 43,
+        "cvr": 0.04909
+      },
+      {
+        "day_ago": 13,
+        "ctr": 0.03165,
+        "freq": 1.64,
+        "spend": 5047.25,
+        "clicks": 1092,
+        "conv": 31,
+        "cvr": 0.02839
+      },
+      {
+        "day_ago": 12,
+        "ctr": 0.03032,
+        "freq": 1.852,
+        "spend": 3188.63,
+        "clicks": 829,
+        "conv": 34,
+        "cvr": 0.04101
+      },
+      {
+        "day_ago": 11,
+        "ctr": 0.03007,
+        "freq": 1.978,
+        "spend": 3501.73,
+        "clicks": 975,
+        "conv": 49,
+        "cvr": 0.05026
+      },
+      {
+        "day_ago": 10,
+        "ctr": 0.03329,
+        "freq": 1.948,
+        "spend": 1900.37,
+        "clicks": 569,
+        "conv": 24,
+        "cvr": 0.04218
+      },
+      {
+        "day_ago": 9,
+        "ctr": 0.03281,
+        "freq": 2.048,
+        "spend": 4396.68,
+        "clicks": 1129,
+        "conv": 56,
+        "cvr": 0.0496
+      },
+      {
+        "day_ago": 8,
+        "ctr": 0.03062,
+        "freq": 1.613,
+        "spend": 4703.03,
+        "clicks": 1116,
+        "conv": 39,
+        "cvr": 0.03495
+      },
+      {
+        "day_ago": 7,
+        "ctr": 0.03514,
+        "freq": 2.206,
+        "spend": 1839.82,
+        "clicks": 384,
+        "conv": 14,
+        "cvr": 0.03646
+      },
+      {
+        "day_ago": 6,
+        "ctr": 0.03376,
+        "freq": 1.675,
+        "spend": 3586.05,
+        "clicks": 915,
+        "conv": 28,
+        "cvr": 0.0306
+      },
+      {
+        "day_ago": 5,
+        "ctr": 0.03365,
+        "freq": 1.668,
+        "spend": 3548.96,
+        "clicks": 1227,
+        "conv": 64,
+        "cvr": 0.05216
+      },
+      {
+        "day_ago": 4,
+        "ctr": 0.03203,
+        "freq": 2.35,
+        "spend": 3527.47,
+        "clicks": 880,
+        "conv": 48,
+        "cvr": 0.05455
+      },
+      {
+        "day_ago": 3,
+        "ctr": 0.03213,
+        "freq": 1.989,
+        "spend": 1990.0,
+        "clicks": 484,
+        "conv": 16,
+        "cvr": 0.03306
+      },
+      {
+        "day_ago": 2,
+        "ctr": 0.03201,
+        "freq": 2.266,
+        "spend": 4961.37,
+        "clicks": 1100,
+        "conv": 55,
+        "cvr": 0.05
+      },
+      {
+        "day_ago": 1,
+        "ctr": 0.03525,
+        "freq": 1.532,
+        "spend": 3873.28,
+        "clicks": 745,
+        "conv": 27,
+        "cvr": 0.03624
+      }
+    ]
+  },
+  {
+    "id": "CR009",
+    "campaign_id": "C201",
+    "channel": "tencent",
+    "title": "会员日三倍积分",
+    "format": "直播切片",
+    "series": [
+      {
+        "day_ago": 14,
+        "ctr": 0.02792,
+        "freq": 1.669,
+        "spend": 3709.16,
+        "clicks": 742,
+        "conv": 25,
+        "cvr": 0.03369
+      },
+      {
+        "day_ago": 13,
+        "ctr": 0.02644,
+        "freq": 1.727,
+        "spend": 2053.9,
+        "clicks": 476,
+        "conv": 25,
+        "cvr": 0.05252
+      },
+      {
+        "day_ago": 12,
+        "ctr": 0.02649,
+        "freq": 2.02,
+        "spend": 3603.72,
+        "clicks": 831,
+        "conv": 46,
+        "cvr": 0.05535
+      },
+      {
+        "day_ago": 11,
+        "ctr": 0.02613,
+        "freq": 2.133,
+        "spend": 4805.21,
+        "clicks": 1203,
+        "conv": 57,
+        "cvr": 0.04738
+      },
+      {
+        "day_ago": 10,
+        "ctr": 0.02558,
+        "freq": 2.495,
+        "spend": 2725.83,
+        "clicks": 588,
+        "conv": 33,
+        "cvr": 0.05612
+      },
+      {
+        "day_ago": 9,
+        "ctr": 0.02573,
+        "freq": 2.595,
+        "spend": 5058.37,
+        "clicks": 1013,
+        "conv": 58,
+        "cvr": 0.05726
+      },
+      {
+        "day_ago": 8,
+        "ctr": 0.0244,
+        "freq": 2.739,
+        "spend": 4237.64,
+        "clicks": 1083,
+        "conv": 45,
+        "cvr": 0.04155
+      },
+      {
+        "day_ago": 7,
+        "ctr": 0.02418,
+        "freq": 2.973,
+        "spend": 4686.25,
+        "clicks": 906,
+        "conv": 29,
+        "cvr": 0.03201
+      },
+      {
+        "day_ago": 6,
+        "ctr": 0.02371,
+        "freq": 3.242,
+        "spend": 2818.94,
+        "clicks": 850,
+        "conv": 34,
+        "cvr": 0.04
+      },
+      {
+        "day_ago": 5,
+        "ctr": 0.02225,
+        "freq": 3.458,
+        "spend": 4674.76,
+        "clicks": 1201,
+        "conv": 47,
+        "cvr": 0.03913
+      },
+      {
+        "day_ago": 4,
+        "ctr": 0.02266,
+        "freq": 3.511,
+        "spend": 1967.67,
+        "clicks": 456,
+        "conv": 14,
+        "cvr": 0.0307
+      },
+      {
+        "day_ago": 3,
+        "ctr": 0.02073,
+        "freq": 3.783,
+        "spend": 2998.14,
+        "clicks": 994,
+        "conv": 39,
+        "cvr": 0.03924
+      },
+      {
+        "day_ago": 2,
+        "ctr": 0.02018,
+        "freq": 3.924,
+        "spend": 3220.98,
+        "clicks": 1097,
+        "conv": 48,
+        "cvr": 0.04376
+      },
+      {
+        "day_ago": 1,
+        "ctr": 0.01937,
+        "freq": 4.267,
+        "spend": 4497.61,
+        "clicks": 1208,
+        "conv": 64,
+        "cvr": 0.05298
+      }
+    ]
+  },
+  {
+    "id": "CR010",
+    "campaign_id": "C202",
+    "channel": "tencent",
+    "title": "达人凌晨护肤routine",
+    "format": "竖版短视频",
+    "series": [
+      {
+        "day_ago": 14,
+        "ctr": 0.02975,
+        "freq": 1.57,
+        "spend": 3170.73,
+        "clicks": 620,
+        "conv": 35,
+        "cvr": 0.05645
+      },
+      {
+        "day_ago": 13,
+        "ctr": 0.02792,
+        "freq": 1.87,
+        "spend": 3927.51,
+        "clicks": 1109,
+        "conv": 46,
+        "cvr": 0.04148
+      },
+      {
+        "day_ago": 12,
+        "ctr": 0.02787,
+        "freq": 2.073,
+        "spend": 4511.42,
+        "clicks": 1256,
+        "conv": 43,
+        "cvr": 0.03424
+      },
+      {
+        "day_ago": 11,
+        "ctr": 0.02689,
+        "freq": 2.177,
+        "spend": 4577.23,
+        "clicks": 1503,
+        "conv": 46,
+        "cvr": 0.03061
+      },
+      {
+        "day_ago": 10,
+        "ctr": 0.02539,
+        "freq": 2.478,
+        "spend": 3264.59,
+        "clicks": 633,
+        "conv": 24,
+        "cvr": 0.03791
+      },
+      {
+        "day_ago": 9,
+        "ctr": 0.02555,
+        "freq": 2.699,
+        "spend": 4630.57,
+        "clicks": 1055,
+        "conv": 34,
+        "cvr": 0.03223
+      },
+      {
+        "day_ago": 8,
+        "ctr": 0.02278,
+        "freq": 2.853,
+        "spend": 2875.91,
+        "clicks": 650,
+        "conv": 29,
+        "cvr": 0.04462
+      },
+      {
+        "day_ago": 7,
+        "ctr": 0.02154,
+        "freq": 2.989,
+        "spend": 4765.24,
+        "clicks": 1249,
+        "conv": 59,
+        "cvr": 0.04724
+      },
+      {
+        "day_ago": 6,
+        "ctr": 0.02221,
+        "freq": 3.161,
+        "spend": 3387.43,
+        "clicks": 832,
+        "conv": 47,
+        "cvr": 0.05649
+      },
+      {
+        "day_ago": 5,
+        "ctr": 0.02042,
+        "freq": 3.438,
+        "spend": 4905.44,
+        "clicks": 1558,
+        "conv": 81,
+        "cvr": 0.05199
+      },
+      {
+        "day_ago": 4,
+        "ctr": 0.01938,
+        "freq": 3.592,
+        "spend": 1811.03,
+        "clicks": 454,
+        "conv": 23,
+        "cvr": 0.05066
+      },
+      {
+        "day_ago": 3,
+        "ctr": 0.01837,
+        "freq": 3.736,
+        "spend": 3834.03,
+        "clicks": 1045,
+        "conv": 36,
+        "cvr": 0.03445
+      },
+      {
+        "day_ago": 2,
+        "ctr": 0.01788,
+        "freq": 3.916,
+        "spend": 1819.8,
+        "clicks": 559,
+        "conv": 24,
+        "cvr": 0.04293
+      },
+      {
+        "day_ago": 1,
+        "ctr": 0.01572,
+        "freq": 4.211,
+        "spend": 4950.72,
+        "clicks": 1103,
+        "conv": 53,
+        "cvr": 0.04805
+      }
+    ]
+  },
+  {
+    "id": "CR011",
+    "campaign_id": "C202",
+    "channel": "tencent",
+    "title": "闺蜜互测盲盒挑战",
+    "format": "图文卡片",
+    "series": [
+      {
+        "day_ago": 14,
+        "ctr": 0.02219,
+        "freq": 1.599,
+        "spend": 2911.79,
+        "clicks": 665,
+        "conv": 36,
+        "cvr": 0.05414
+      },
+      {
+        "day_ago": 13,
+        "ctr": 0.02259,
+        "freq": 1.733,
+        "spend": 3038.97,
+        "clicks": 610,
+        "conv": 28,
+        "cvr": 0.0459
+      },
+      {
+        "day_ago": 12,
+        "ctr": 0.02126,
+        "freq": 2.087,
+        "spend": 2522.17,
+        "clicks": 512,
+        "conv": 22,
+        "cvr": 0.04297
+      },
+      {
+        "day_ago": 11,
+        "ctr": 0.02083,
+        "freq": 2.218,
+        "spend": 4769.99,
+        "clicks": 1137,
+        "conv": 40,
+        "cvr": 0.03518
+      },
+      {
+        "day_ago": 10,
+        "ctr": 0.0187,
+        "freq": 2.33,
+        "spend": 4476.75,
+        "clicks": 1117,
+        "conv": 42,
+        "cvr": 0.0376
+      },
+      {
+        "day_ago": 9,
+        "ctr": 0.0193,
+        "freq": 2.671,
+        "spend": 4156.72,
+        "clicks": 975,
+        "conv": 32,
+        "cvr": 0.03282
+      },
+      {
+        "day_ago": 8,
+        "ctr": 0.01717,
+        "freq": 2.715,
+        "spend": 5046.38,
+        "clicks": 988,
+        "conv": 34,
+        "cvr": 0.03441
+      },
+      {
+        "day_ago": 7,
+        "ctr": 0.01729,
+        "freq": 3.08,
+        "spend": 2818.66,
+        "clicks": 580,
+        "conv": 23,
+        "cvr": 0.03966
+      },
+      {
+        "day_ago": 6,
+        "ctr": 0.01705,
+        "freq": 3.219,
+        "spend": 3451.94,
+        "clicks": 746,
+        "conv": 31,
+        "cvr": 0.04155
+      },
+      {
+        "day_ago": 5,
+        "ctr": 0.01578,
+        "freq": 3.467,
+        "spend": 2393.69,
+        "clicks": 653,
+        "conv": 29,
+        "cvr": 0.04441
+      },
+      {
+        "day_ago": 4,
+        "ctr": 0.01516,
+        "freq": 3.568,
+        "spend": 2281.68,
+        "clicks": 451,
+        "conv": 14,
+        "cvr": 0.03104
+      },
+      {
+        "day_ago": 3,
+        "ctr": 0.01411,
+        "freq": 3.761,
+        "spend": 5178.86,
+        "clicks": 1604,
+        "conv": 76,
+        "cvr": 0.04738
+      },
+      {
+        "day_ago": 2,
+        "ctr": 0.01266,
+        "freq": 4.062,
+        "spend": 3403.09,
+        "clicks": 1032,
+        "conv": 56,
+        "cvr": 0.05426
+      },
+      {
+        "day_ago": 1,
+        "ctr": 0.01257,
+        "freq": 4.202,
+        "spend": 5070.38,
+        "clicks": 1121,
+        "conv": 43,
+        "cvr": 0.03836
+      }
+    ]
+  },
+  {
+    "id": "CR012",
+    "campaign_id": "C202",
+    "channel": "tencent",
+    "title": "创始人谈研发初心",
+    "format": "直播切片",
+    "series": [
+      {
+        "day_ago": 14,
+        "ctr": 0.02256,
+        "freq": 1.686,
+        "spend": 2417.71,
+        "clicks": 752,
+        "conv": 42,
+        "cvr": 0.05585
+      },
+      {
+        "day_ago": 13,
+        "ctr": 0.02143,
+        "freq": 1.744,
+        "spend": 5029.4,
+        "clicks": 1309,
+        "conv": 67,
+        "cvr": 0.05118
+      },
+      {
+        "day_ago": 12,
+        "ctr": 0.02087,
+        "freq": 1.981,
+        "spend": 3042.57,
+        "clicks": 717,
+        "conv": 26,
+        "cvr": 0.03626
+      },
+      {
+        "day_ago": 11,
+        "ctr": 0.02077,
+        "freq": 2.13,
+        "spend": 5014.99,
+        "clicks": 1243,
+        "conv": 36,
+        "cvr": 0.02896
+      },
+      {
+        "day_ago": 10,
+        "ctr": 0.01949,
+        "freq": 2.427,
+        "spend": 2094.59,
+        "clicks": 474,
+        "conv": 20,
+        "cvr": 0.04219
+      },
+      {
+        "day_ago": 9,
+        "ctr": 0.01945,
+        "freq": 2.675,
+        "spend": 4487.97,
+        "clicks": 1144,
+        "conv": 38,
+        "cvr": 0.03322
+      },
+      {
+        "day_ago": 8,
+        "ctr": 0.01901,
+        "freq": 2.765,
+        "spend": 3961.81,
+        "clicks": 858,
+        "conv": 36,
+        "cvr": 0.04196
+      },
+      {
+        "day_ago": 7,
+        "ctr": 0.01836,
+        "freq": 3.001,
+        "spend": 5049.49,
+        "clicks": 1104,
+        "conv": 50,
+        "cvr": 0.04529
+      },
+      {
+        "day_ago": 6,
+        "ctr": 0.01692,
+        "freq": 3.152,
+        "spend": 3146.63,
+        "clicks": 624,
+        "conv": 34,
+        "cvr": 0.05449
+      },
+      {
+        "day_ago": 5,
+        "ctr": 0.01705,
+        "freq": 3.311,
+        "spend": 3814.88,
+        "clicks": 1025,
+        "conv": 33,
+        "cvr": 0.0322
+      },
+      {
+        "day_ago": 4,
+        "ctr": 0.01703,
+        "freq": 3.519,
+        "spend": 2004.76,
+        "clicks": 714,
+        "conv": 38,
+        "cvr": 0.05322
+      },
+      {
+        "day_ago": 3,
+        "ctr": 0.01565,
+        "freq": 3.824,
+        "spend": 4201.15,
+        "clicks": 1247,
+        "conv": 37,
+        "cvr": 0.02967
+      },
+      {
+        "day_ago": 2,
+        "ctr": 0.01624,
+        "freq": 3.975,
+        "spend": 4301.82,
+        "clicks": 1179,
+        "conv": 66,
+        "cvr": 0.05598
+      },
+      {
+        "day_ago": 1,
+        "ctr": 0.0154,
+        "freq": 4.269,
+        "spend": 3948.61,
+        "clicks": 1078,
+        "conv": 48,
+        "cvr": 0.04453
+      }
+    ]
+  },
+  {
+    "id": "CR013",
+    "campaign_id": "C301",
+    "channel": "xiaohongshu",
+    "title": "早C晚A成分党功课",
+    "format": "竖版短视频",
+    "series": [
+      {
+        "day_ago": 14,
+        "ctr": 0.02455,
+        "freq": 1.598,
+        "spend": 3605.5,
+        "clicks": 1047,
+        "conv": 32,
+        "cvr": 0.03056
+      },
+      {
+        "day_ago": 13,
+        "ctr": 0.02679,
+        "freq": 1.979,
+        "spend": 4235.44,
+        "clicks": 820,
+        "conv": 27,
+        "cvr": 0.03293
+      },
+      {
+        "day_ago": 12,
+        "ctr": 0.02344,
+        "freq": 1.946,
+        "spend": 4608.28,
+        "clicks": 1250,
+        "conv": 40,
+        "cvr": 0.032
+      },
+      {
+        "day_ago": 11,
+        "ctr": 0.02679,
+        "freq": 1.879,
+        "spend": 3838.02,
+        "clicks": 1077,
+        "conv": 60,
+        "cvr": 0.05571
+      },
+      {
+        "day_ago": 10,
+        "ctr": 0.02397,
+        "freq": 2.388,
+        "spend": 2071.47,
+        "clicks": 471,
+        "conv": 22,
+        "cvr": 0.04671
+      },
+      {
+        "day_ago": 9,
+        "ctr": 0.02411,
+        "freq": 2.291,
+        "spend": 1872.99,
+        "clicks": 378,
+        "conv": 12,
+        "cvr": 0.03175
+      },
+      {
+        "day_ago": 8,
+        "ctr": 0.02679,
+        "freq": 1.764,
+        "spend": 3373.94,
+        "clicks": 746,
+        "conv": 37,
+        "cvr": 0.0496
+      },
+      {
+        "day_ago": 7,
+        "ctr": 0.02659,
+        "freq": 2.482,
+        "spend": 2419.77,
+        "clicks": 473,
+        "conv": 24,
+        "cvr": 0.05074
+      },
+      {
+        "day_ago": 6,
+        "ctr": 0.02572,
+        "freq": 2.383,
+        "spend": 5104.58,
+        "clicks": 1596,
+        "conv": 50,
+        "cvr": 0.03133
+      },
+      {
+        "day_ago": 5,
+        "ctr": 0.02496,
+        "freq": 1.685,
+        "spend": 2809.54,
+        "clicks": 674,
+        "conv": 37,
+        "cvr": 0.0549
+      },
+      {
+        "day_ago": 4,
+        "ctr": 0.0265,
+        "freq": 1.731,
+        "spend": 2460.14,
+        "clicks": 747,
+        "conv": 22,
+        "cvr": 0.02945
+      },
+      {
+        "day_ago": 3,
+        "ctr": 0.02619,
+        "freq": 2.195,
+        "spend": 4444.99,
+        "clicks": 1179,
+        "conv": 38,
+        "cvr": 0.03223
+      },
+      {
+        "day_ago": 2,
+        "ctr": 0.02484,
+        "freq": 2.185,
+        "spend": 4476.66,
+        "clicks": 894,
+        "conv": 36,
+        "cvr": 0.04027
+      },
+      {
+        "day_ago": 1,
+        "ctr": 0.02647,
+        "freq": 1.973,
+        "spend": 2207.34,
+        "clicks": 626,
+        "conv": 29,
+        "cvr": 0.04633
+      }
+    ]
+  },
+  {
+    "id": "CR014",
+    "campaign_id": "C301",
+    "channel": "xiaohongshu",
+    "title": "空瓶记：回购第五瓶",
+    "format": "图文卡片",
+    "series": [
+      {
+        "day_ago": 14,
+        "ctr": 0.03431,
+        "freq": 2.161,
+        "spend": 4683.83,
+        "clicks": 1128,
+        "conv": 37,
+        "cvr": 0.0328
+      },
+      {
+        "day_ago": 13,
+        "ctr": 0.03746,
+        "freq": 1.702,
+        "spend": 4466.85,
+        "clicks": 888,
+        "conv": 36,
+        "cvr": 0.04054
+      },
+      {
+        "day_ago": 12,
+        "ctr": 0.03522,
+        "freq": 2.31,
+        "spend": 3412.79,
+        "clicks": 1011,
+        "conv": 37,
+        "cvr": 0.0366
+      },
+      {
+        "day_ago": 11,
+        "ctr": 0.03546,
+        "freq": 1.64,
+        "spend": 1895.17,
+        "clicks": 597,
+        "conv": 34,
+        "cvr": 0.05695
+      },
+      {
+        "day_ago": 10,
+        "ctr": 0.03784,
+        "freq": 1.716,
+        "spend": 3136.07,
+        "clicks": 721,
+        "conv": 35,
+        "cvr": 0.04854
+      },
+      {
+        "day_ago": 9,
+        "ctr": 0.03439,
+        "freq": 1.71,
+        "spend": 2026.16,
+        "clicks": 489,
+        "conv": 18,
+        "cvr": 0.03681
+      },
+      {
+        "day_ago": 8,
+        "ctr": 0.03465,
+        "freq": 2.5,
+        "spend": 4250.77,
+        "clicks": 1044,
+        "conv": 33,
+        "cvr": 0.03161
+      },
+      {
+        "day_ago": 7,
+        "ctr": 0.03581,
+        "freq": 1.813,
+        "spend": 4474.13,
+        "clicks": 1158,
+        "conv": 56,
+        "cvr": 0.04836
+      },
+      {
+        "day_ago": 6,
+        "ctr": 0.03361,
+        "freq": 1.592,
+        "spend": 2510.38,
+        "clicks": 624,
+        "conv": 28,
+        "cvr": 0.04487
+      },
+      {
+        "day_ago": 5,
+        "ctr": 0.03481,
+        "freq": 1.652,
+        "spend": 2140.66,
+        "clicks": 516,
+        "conv": 25,
+        "cvr": 0.04845
+      },
+      {
+        "day_ago": 4,
+        "ctr": 0.03351,
+        "freq": 2.122,
+        "spend": 3826.18,
+        "clicks": 1036,
+        "conv": 44,
+        "cvr": 0.04247
+      },
+      {
+        "day_ago": 3,
+        "ctr": 0.03762,
+        "freq": 1.813,
+        "spend": 2451.33,
+        "clicks": 478,
+        "conv": 24,
+        "cvr": 0.05021
+      },
+      {
+        "day_ago": 2,
+        "ctr": 0.03353,
+        "freq": 1.673,
+        "spend": 2812.34,
+        "clicks": 756,
+        "conv": 21,
+        "cvr": 0.02778
+      },
+      {
+        "day_ago": 1,
+        "ctr": 0.03512,
+        "freq": 2.423,
+        "spend": 4832.47,
+        "clicks": 1252,
+        "conv": 37,
+        "cvr": 0.02955
+      }
+    ]
+  },
+  {
+    "id": "CR015",
+    "campaign_id": "C301",
+    "channel": "xiaohongshu",
+    "title": "敏肌换季修护清单",
+    "format": "直播切片",
+    "series": [
+      {
+        "day_ago": 14,
+        "ctr": 0.02332,
+        "freq": 1.559,
+        "spend": 3257.59,
+        "clicks": 703,
+        "conv": 32,
+        "cvr": 0.04552
+      },
+      {
+        "day_ago": 13,
+        "ctr": 0.02343,
+        "freq": 1.772,
+        "spend": 3281.12,
+        "clicks": 694,
+        "conv": 34,
+        "cvr": 0.04899
+      },
+      {
+        "day_ago": 12,
+        "ctr": 0.02324,
+        "freq": 1.986,
+        "spend": 2343.43,
+        "clicks": 502,
+        "conv": 28,
+        "cvr": 0.05578
+      },
+      {
+        "day_ago": 11,
+        "ctr": 0.02088,
+        "freq": 2.275,
+        "spend": 2848.07,
+        "clicks": 889,
+        "conv": 46,
+        "cvr": 0.05174
+      },
+      {
+        "day_ago": 10,
+        "ctr": 0.01994,
+        "freq": 2.362,
+        "spend": 3702.97,
+        "clicks": 1202,
+        "conv": 54,
+        "cvr": 0.04493
+      },
+      {
+        "day_ago": 9,
+        "ctr": 0.01881,
+        "freq": 2.648,
+        "spend": 2364.5,
+        "clicks": 747,
+        "conv": 23,
+        "cvr": 0.03079
+      },
+      {
+        "day_ago": 8,
+        "ctr": 0.0187,
+        "freq": 2.861,
+        "spend": 3915.14,
+        "clicks": 886,
+        "conv": 42,
+        "cvr": 0.0474
+      },
+      {
+        "day_ago": 7,
+        "ctr": 0.01708,
+        "freq": 2.936,
+        "spend": 4896.48,
+        "clicks": 1523,
+        "conv": 57,
+        "cvr": 0.03743
+      },
+      {
+        "day_ago": 6,
+        "ctr": 0.01658,
+        "freq": 3.284,
+        "spend": 2412.43,
+        "clicks": 671,
+        "conv": 38,
+        "cvr": 0.05663
+      },
+      {
+        "day_ago": 5,
+        "ctr": 0.01546,
+        "freq": 3.466,
+        "spend": 2060.22,
+        "clicks": 409,
+        "conv": 23,
+        "cvr": 0.05623
+      },
+      {
+        "day_ago": 4,
+        "ctr": 0.01557,
+        "freq": 3.686,
+        "spend": 4910.59,
+        "clicks": 966,
+        "conv": 46,
+        "cvr": 0.04762
+      },
+      {
+        "day_ago": 3,
+        "ctr": 0.01417,
+        "freq": 3.851,
+        "spend": 4655.98,
+        "clicks": 978,
+        "conv": 53,
+        "cvr": 0.05419
+      },
+      {
+        "day_ago": 2,
+        "ctr": 0.01399,
+        "freq": 4.032,
+        "spend": 3541.41,
+        "clicks": 1091,
+        "conv": 54,
+        "cvr": 0.0495
+      },
+      {
+        "day_ago": 1,
+        "ctr": 0.0125,
+        "freq": 4.109,
+        "spend": 4612.08,
+        "clicks": 1293,
+        "conv": 67,
+        "cvr": 0.05182
+      }
+    ]
+  },
+  {
+    "id": "CR016",
+    "campaign_id": "C302",
+    "channel": "xiaohongshu",
+    "title": "成分表红黑榜速查",
+    "format": "竖版短视频",
+    "series": [
+      {
+        "day_ago": 14,
+        "ctr": 0.03063,
+        "freq": 1.452,
+        "spend": 4451.45,
+        "clicks": 1125,
+        "conv": 36,
+        "cvr": 0.032
+      },
+      {
+        "day_ago": 13,
+        "ctr": 0.03429,
+        "freq": 1.981,
+        "spend": 3200.41,
+        "clicks": 736,
+        "conv": 38,
+        "cvr": 0.05163
+      },
+      {
+        "day_ago": 12,
+        "ctr": 0.03584,
+        "freq": 1.711,
+        "spend": 2516.81,
+        "clicks": 833,
+        "conv": 35,
+        "cvr": 0.04202
+      },
+      {
+        "day_ago": 11,
+        "ctr": 0.03549,
+        "freq": 1.932,
+        "spend": 3810.53,
+        "clicks": 783,
+        "conv": 38,
+        "cvr": 0.04853
+      },
+      {
+        "day_ago": 10,
+        "ctr": 0.03123,
+        "freq": 1.892,
+        "spend": 4108.98,
+        "clicks": 1229,
+        "conv": 69,
+        "cvr": 0.05614
+      },
+      {
+        "day_ago": 9,
+        "ctr": 0.0348,
+        "freq": 2.215,
+        "spend": 3005.01,
+        "clicks": 792,
+        "conv": 23,
+        "cvr": 0.02904
+      },
+      {
+        "day_ago": 8,
+        "ctr": 0.03073,
+        "freq": 1.498,
+        "spend": 3157.47,
+        "clicks": 900,
+        "conv": 43,
+        "cvr": 0.04778
+      },
+      {
+        "day_ago": 7,
+        "ctr": 0.03435,
+        "freq": 1.462,
+        "spend": 3512.63,
+        "clicks": 900,
+        "conv": 46,
+        "cvr": 0.05111
+      },
+      {
+        "day_ago": 6,
+        "ctr": 0.03336,
+        "freq": 2.385,
+        "spend": 2465.67,
+        "clicks": 496,
+        "conv": 25,
+        "cvr": 0.0504
+      },
+      {
+        "day_ago": 5,
+        "ctr": 0.03251,
+        "freq": 2.353,
+        "spend": 3177.78,
+        "clicks": 1113,
+        "conv": 45,
+        "cvr": 0.04043
+      },
+      {
+        "day_ago": 4,
+        "ctr": 0.03434,
+        "freq": 2.292,
+        "spend": 1903.89,
+        "clicks": 456,
+        "conv": 24,
+        "cvr": 0.05263
+      },
+      {
+        "day_ago": 3,
+        "ctr": 0.03571,
+        "freq": 1.433,
+        "spend": 4994.72,
+        "clicks": 1297,
+        "conv": 43,
+        "cvr": 0.03315
+      },
+      {
+        "day_ago": 2,
+        "ctr": 0.03231,
+        "freq": 1.824,
+        "spend": 3643.1,
+        "clicks": 1002,
+        "conv": 38,
+        "cvr": 0.03792
+      },
+      {
+        "day_ago": 1,
+        "ctr": 0.0356,
+        "freq": 2.352,
+        "spend": 2813.65,
+        "clicks": 924,
+        "conv": 39,
+        "cvr": 0.04221
+      }
+    ]
+  },
+  {
+    "id": "CR017",
+    "campaign_id": "C302",
+    "channel": "xiaohongshu",
+    "title": "百元预算抗老方案",
+    "format": "图文卡片",
+    "series": [
+      {
+        "day_ago": 14,
+        "ctr": 0.02688,
+        "freq": 1.571,
+        "spend": 4770.75,
+        "clicks": 1470,
+        "conv": 80,
+        "cvr": 0.05442
+      },
+      {
+        "day_ago": 13,
+        "ctr": 0.02439,
+        "freq": 1.794,
+        "spend": 3074.23,
+        "clicks": 985,
+        "conv": 35,
+        "cvr": 0.03553
+      },
+      {
+        "day_ago": 12,
+        "ctr": 0.02388,
+        "freq": 1.901,
+        "spend": 3061.77,
+        "clicks": 836,
+        "conv": 33,
+        "cvr": 0.03947
+      },
+      {
+        "day_ago": 11,
+        "ctr": 0.02256,
+        "freq": 2.231,
+        "spend": 2877.93,
+        "clicks": 750,
+        "conv": 24,
+        "cvr": 0.032
+      },
+      {
+        "day_ago": 10,
+        "ctr": 0.02133,
+        "freq": 2.409,
+        "spend": 2126.61,
+        "clicks": 446,
+        "conv": 23,
+        "cvr": 0.05157
+      },
+      {
+        "day_ago": 9,
+        "ctr": 0.02145,
+        "freq": 2.696,
+        "spend": 5162.78,
+        "clicks": 1785,
+        "conv": 92,
+        "cvr": 0.05154
+      },
+      {
+        "day_ago": 8,
+        "ctr": 0.02114,
+        "freq": 2.73,
+        "spend": 3643.7,
+        "clicks": 725,
+        "conv": 39,
+        "cvr": 0.05379
+      },
+      {
+        "day_ago": 7,
+        "ctr": 0.01994,
+        "freq": 2.949,
+        "spend": 3894.17,
+        "clicks": 816,
+        "conv": 30,
+        "cvr": 0.03676
+      },
+      {
+        "day_ago": 6,
+        "ctr": 0.01882,
+        "freq": 3.163,
+        "spend": 3547.93,
+        "clicks": 934,
+        "conv": 29,
+        "cvr": 0.03105
+      },
+      {
+        "day_ago": 5,
+        "ctr": 0.01814,
+        "freq": 3.491,
+        "spend": 2191.61,
+        "clicks": 703,
+        "conv": 28,
+        "cvr": 0.03983
+      },
+      {
+        "day_ago": 4,
+        "ctr": 0.0165,
+        "freq": 3.605,
+        "spend": 4029.03,
+        "clicks": 993,
+        "conv": 35,
+        "cvr": 0.03525
+      },
+      {
+        "day_ago": 3,
+        "ctr": 0.01582,
+        "freq": 3.749,
+        "spend": 4441.53,
+        "clicks": 1023,
+        "conv": 32,
+        "cvr": 0.03128
+      },
+      {
+        "day_ago": 2,
+        "ctr": 0.01511,
+        "freq": 4.01,
+        "spend": 2416.84,
+        "clicks": 548,
+        "conv": 15,
+        "cvr": 0.02737
+      },
+      {
+        "day_ago": 1,
+        "ctr": 0.01409,
+        "freq": 4.24,
+        "spend": 1848.92,
+        "clicks": 576,
+        "conv": 25,
+        "cvr": 0.0434
+      }
+    ]
+  },
+  {
+    "id": "CR018",
+    "campaign_id": "C302",
+    "channel": "xiaohongshu",
+    "title": "皮肤科博士答疑",
+    "format": "直播切片",
+    "series": [
+      {
+        "day_ago": 14,
+        "ctr": 0.02579,
+        "freq": 1.559,
+        "spend": 2123.29,
+        "clicks": 482,
+        "conv": 14,
+        "cvr": 0.02905
+      },
+      {
+        "day_ago": 13,
+        "ctr": 0.02429,
+        "freq": 1.857,
+        "spend": 2123.77,
+        "clicks": 420,
+        "conv": 15,
+        "cvr": 0.03571
+      },
+      {
+        "day_ago": 12,
+        "ctr": 0.02483,
+        "freq": 1.917,
+        "spend": 2377.22,
+        "clicks": 475,
+        "conv": 16,
+        "cvr": 0.03368
+      },
+      {
+        "day_ago": 11,
+        "ctr": 0.02381,
+        "freq": 2.16,
+        "spend": 4661.65,
+        "clicks": 1023,
+        "conv": 55,
+        "cvr": 0.05376
+      },
+      {
+        "day_ago": 10,
+        "ctr": 0.02314,
+        "freq": 2.328,
+        "spend": 4374.37,
+        "clicks": 1484,
+        "conv": 48,
+        "cvr": 0.03235
+      },
+      {
+        "day_ago": 9,
+        "ctr": 0.02376,
+        "freq": 2.663,
+        "spend": 2360.69,
+        "clicks": 557,
+        "conv": 25,
+        "cvr": 0.04488
+      },
+      {
+        "day_ago": 8,
+        "ctr": 0.02144,
+        "freq": 2.852,
+        "spend": 5040.77,
+        "clicks": 1072,
+        "conv": 59,
+        "cvr": 0.05504
+      },
+      {
+        "day_ago": 7,
+        "ctr": 0.02229,
+        "freq": 2.916,
+        "spend": 4349.65,
+        "clicks": 932,
+        "conv": 39,
+        "cvr": 0.04185
+      },
+      {
+        "day_ago": 6,
+        "ctr": 0.02159,
+        "freq": 3.144,
+        "spend": 3397.94,
+        "clicks": 1091,
+        "conv": 34,
+        "cvr": 0.03116
+      },
+      {
+        "day_ago": 5,
+        "ctr": 0.02078,
+        "freq": 3.459,
+        "spend": 4378.84,
+        "clicks": 1410,
+        "conv": 64,
+        "cvr": 0.04539
+      },
+      {
+        "day_ago": 4,
+        "ctr": 0.02039,
+        "freq": 3.603,
+        "spend": 3932.54,
+        "clicks": 1358,
+        "conv": 53,
+        "cvr": 0.03903
+      },
+      {
+        "day_ago": 3,
+        "ctr": 0.02054,
+        "freq": 3.872,
+        "spend": 4425.82,
+        "clicks": 954,
+        "conv": 38,
+        "cvr": 0.03983
+      },
+      {
+        "day_ago": 2,
+        "ctr": 0.01944,
+        "freq": 3.98,
+        "spend": 4929.91,
+        "clicks": 1522,
+        "conv": 69,
+        "cvr": 0.04534
+      },
+      {
+        "day_ago": 1,
+        "ctr": 0.01837,
+        "freq": 4.21,
+        "spend": 2536.35,
+        "clicks": 703,
+        "conv": 35,
+        "cvr": 0.04979
+      }
+    ]
+  },
+  {
+    "id": "CR019",
+    "campaign_id": "C401",
+    "channel": "baidu",
+    "title": "官网正品防伪查询",
+    "format": "竖版短视频",
+    "series": [
+      {
+        "day_ago": 14,
+        "ctr": 0.03148,
+        "freq": 2.112,
+        "spend": 4958.89,
+        "clicks": 1699,
+        "conv": 54,
+        "cvr": 0.03178
+      },
+      {
+        "day_ago": 13,
+        "ctr": 0.03483,
+        "freq": 1.485,
+        "spend": 3795.8,
+        "clicks": 1299,
+        "conv": 64,
+        "cvr": 0.04927
+      },
+      {
+        "day_ago": 12,
+        "ctr": 0.03223,
+        "freq": 2.399,
+        "spend": 4662.32,
+        "clicks": 1131,
+        "conv": 62,
+        "cvr": 0.05482
+      },
+      {
+        "day_ago": 11,
+        "ctr": 0.03171,
+        "freq": 2.111,
+        "spend": 4001.11,
+        "clicks": 884,
+        "conv": 49,
+        "cvr": 0.05543
+      },
+      {
+        "day_ago": 10,
+        "ctr": 0.03418,
+        "freq": 1.789,
+        "spend": 2198.03,
+        "clicks": 504,
+        "conv": 26,
+        "cvr": 0.05159
+      },
+      {
+        "day_ago": 9,
+        "ctr": 0.03288,
+        "freq": 2.084,
+        "spend": 3623.69,
+        "clicks": 910,
+        "conv": 50,
+        "cvr": 0.05495
+      },
+      {
+        "day_ago": 8,
+        "ctr": 0.03395,
+        "freq": 2.251,
+        "spend": 4089.49,
+        "clicks": 884,
+        "conv": 34,
+        "cvr": 0.03846
+      },
+      {
+        "day_ago": 7,
+        "ctr": 0.03273,
+        "freq": 1.954,
+        "spend": 3527.2,
+        "clicks": 1029,
+        "conv": 40,
+        "cvr": 0.03887
+      },
+      {
+        "day_ago": 6,
+        "ctr": 0.03506,
+        "freq": 2.349,
+        "spend": 4439.96,
+        "clicks": 1248,
+        "conv": 44,
+        "cvr": 0.03526
+      },
+      {
+        "day_ago": 5,
+        "ctr": 0.03098,
+        "freq": 1.609,
+        "spend": 2693.38,
+        "clicks": 955,
+        "conv": 54,
+        "cvr": 0.05654
+      },
+      {
+        "day_ago": 4,
+        "ctr": 0.03099,
+        "freq": 1.57,
+        "spend": 5150.88,
+        "clicks": 1054,
+        "conv": 31,
+        "cvr": 0.02941
+      },
+      {
+        "day_ago": 3,
+        "ctr": 0.03373,
+        "freq": 1.885,
+        "spend": 3409.08,
+        "clicks": 687,
+        "conv": 23,
+        "cvr": 0.03348
+      },
+      {
+        "day_ago": 2,
+        "ctr": 0.03323,
+        "freq": 1.977,
+        "spend": 3568.58,
+        "clicks": 687,
+        "conv": 31,
+        "cvr": 0.04512
+      },
+      {
+        "day_ago": 1,
+        "ctr": 0.03485,
+        "freq": 2.273,
+        "spend": 1804.19,
+        "clicks": 377,
+        "conv": 20,
+        "cvr": 0.05305
+      }
+    ]
+  },
+  {
+    "id": "CR020",
+    "campaign_id": "C401",
+    "channel": "baidu",
+    "title": "官方旗舰店周年庆",
+    "format": "图文卡片",
+    "series": [
+      {
+        "day_ago": 14,
+        "ctr": 0.03734,
+        "freq": 1.673,
+        "spend": 3543.21,
+        "clicks": 1040,
+        "conv": 31,
+        "cvr": 0.02981
+      },
+      {
+        "day_ago": 13,
+        "ctr": 0.03627,
+        "freq": 1.872,
+        "spend": 2536.81,
+        "clicks": 594,
+        "conv": 27,
+        "cvr": 0.04545
+      },
+      {
+        "day_ago": 12,
+        "ctr": 0.03443,
+        "freq": 1.937,
+        "spend": 3184.85,
+        "clicks": 1071,
+        "conv": 31,
+        "cvr": 0.02894
+      },
+      {
+        "day_ago": 11,
+        "ctr": 0.03109,
+        "freq": 2.195,
+        "spend": 4812.57,
+        "clicks": 1218,
+        "conv": 56,
+        "cvr": 0.04598
+      },
+      {
+        "day_ago": 10,
+        "ctr": 0.032,
+        "freq": 2.372,
+        "spend": 5069.38,
+        "clicks": 985,
+        "conv": 42,
+        "cvr": 0.04264
+      },
+      {
+        "day_ago": 9,
+        "ctr": 0.02937,
+        "freq": 2.566,
+        "spend": 2908.95,
+        "clicks": 815,
+        "conv": 36,
+        "cvr": 0.04417
+      },
+      {
+        "day_ago": 8,
+        "ctr": 0.02844,
+        "freq": 2.821,
+        "spend": 3314.93,
+        "clicks": 952,
+        "conv": 28,
+        "cvr": 0.02941
+      },
+      {
+        "day_ago": 7,
+        "ctr": 0.02753,
+        "freq": 3.052,
+        "spend": 2127.7,
+        "clicks": 565,
+        "conv": 20,
+        "cvr": 0.0354
+      },
+      {
+        "day_ago": 6,
+        "ctr": 0.02653,
+        "freq": 3.119,
+        "spend": 5108.9,
+        "clicks": 996,
+        "conv": 42,
+        "cvr": 0.04217
+      },
+      {
+        "day_ago": 5,
+        "ctr": 0.02441,
+        "freq": 3.382,
+        "spend": 2681.04,
+        "clicks": 538,
+        "conv": 17,
+        "cvr": 0.0316
+      },
+      {
+        "day_ago": 4,
+        "ctr": 0.02406,
+        "freq": 3.627,
+        "spend": 4830.29,
+        "clicks": 1225,
+        "conv": 67,
+        "cvr": 0.05469
+      },
+      {
+        "day_ago": 3,
+        "ctr": 0.02206,
+        "freq": 3.875,
+        "spend": 3473.6,
+        "clicks": 871,
+        "conv": 29,
+        "cvr": 0.0333
+      },
+      {
+        "day_ago": 2,
+        "ctr": 0.01968,
+        "freq": 3.923,
+        "spend": 3547.44,
+        "clicks": 783,
+        "conv": 33,
+        "cvr": 0.04215
+      },
+      {
+        "day_ago": 1,
+        "ctr": 0.02026,
+        "freq": 4.175,
+        "spend": 3225.86,
+        "clicks": 848,
+        "conv": 40,
+        "cvr": 0.04717
+      }
+    ]
+  },
+  {
+    "id": "CR021",
+    "campaign_id": "C401",
+    "channel": "baidu",
+    "title": "会员专属礼盒预约",
+    "format": "直播切片",
+    "series": [
+      {
+        "day_ago": 14,
+        "ctr": 0.02696,
+        "freq": 1.598,
+        "spend": 4303.7,
+        "clicks": 1001,
+        "conv": 34,
+        "cvr": 0.03397
+      },
+      {
+        "day_ago": 13,
+        "ctr": 0.02616,
+        "freq": 1.877,
+        "spend": 5114.23,
+        "clicks": 1395,
+        "conv": 41,
+        "cvr": 0.02939
+      },
+      {
+        "day_ago": 12,
+        "ctr": 0.02455,
+        "freq": 2.003,
+        "spend": 2355.74,
+        "clicks": 500,
+        "conv": 17,
+        "cvr": 0.034
+      },
+      {
+        "day_ago": 11,
+        "ctr": 0.02522,
+        "freq": 2.22,
+        "spend": 2640.41,
+        "clicks": 941,
+        "conv": 44,
+        "cvr": 0.04676
+      },
+      {
+        "day_ago": 10,
+        "ctr": 0.02405,
+        "freq": 2.305,
+        "spend": 4288.18,
+        "clicks": 926,
+        "conv": 52,
+        "cvr": 0.05616
+      },
+      {
+        "day_ago": 9,
+        "ctr": 0.02258,
+        "freq": 2.514,
+        "spend": 1958.73,
+        "clicks": 492,
+        "conv": 20,
+        "cvr": 0.04065
+      },
+      {
+        "day_ago": 8,
+        "ctr": 0.02161,
+        "freq": 2.897,
+        "spend": 3916.11,
+        "clicks": 762,
+        "conv": 43,
+        "cvr": 0.05643
+      },
+      {
+        "day_ago": 7,
+        "ctr": 0.02154,
+        "freq": 3.091,
+        "spend": 2189.62,
+        "clicks": 632,
+        "conv": 30,
+        "cvr": 0.04747
+      },
+      {
+        "day_ago": 6,
+        "ctr": 0.02245,
+        "freq": 3.246,
+        "spend": 4303.17,
+        "clicks": 1459,
+        "conv": 70,
+        "cvr": 0.04798
+      },
+      {
+        "day_ago": 5,
+        "ctr": 0.01983,
+        "freq": 3.482,
+        "spend": 4321.95,
+        "clicks": 1065,
+        "conv": 50,
+        "cvr": 0.04695
+      },
+      {
+        "day_ago": 4,
+        "ctr": 0.02016,
+        "freq": 3.537,
+        "spend": 1913.83,
+        "clicks": 440,
+        "conv": 12,
+        "cvr": 0.02727
+      },
+      {
+        "day_ago": 3,
+        "ctr": 0.01933,
+        "freq": 3.742,
+        "spend": 3148.57,
+        "clicks": 854,
+        "conv": 43,
+        "cvr": 0.05035
+      },
+      {
+        "day_ago": 2,
+        "ctr": 0.01983,
+        "freq": 3.925,
+        "spend": 4671.88,
+        "clicks": 1618,
+        "conv": 46,
+        "cvr": 0.02843
+      },
+      {
+        "day_ago": 1,
+        "ctr": 0.01908,
+        "freq": 4.297,
+        "spend": 4216.63,
+        "clicks": 836,
+        "conv": 35,
+        "cvr": 0.04187
+      }
+    ]
+  },
+  {
+    "id": "CR022",
+    "campaign_id": "C402",
+    "channel": "baidu",
+    "title": "熬夜肌急救指南",
+    "format": "竖版短视频",
+    "series": [
+      {
+        "day_ago": 14,
+        "ctr": 0.02764,
+        "freq": 2.261,
+        "spend": 1549.88,
+        "clicks": 381,
+        "conv": 21,
+        "cvr": 0.05512
+      },
+      {
+        "day_ago": 13,
+        "ctr": 0.02472,
+        "freq": 2.464,
+        "spend": 1294.64,
+        "clicks": 373,
+        "conv": 16,
+        "cvr": 0.0429
+      },
+      {
+        "day_ago": 12,
+        "ctr": 0.0274,
+        "freq": 1.718,
+        "spend": 1199.79,
+        "clicks": 303,
+        "conv": 10,
+        "cvr": 0.033
+      },
+      {
+        "day_ago": 11,
+        "ctr": 0.02773,
+        "freq": 1.598,
+        "spend": 912.01,
+        "clicks": 264,
+        "conv": 12,
+        "cvr": 0.04545
+      },
+      {
+        "day_ago": 10,
+        "ctr": 0.02816,
+        "freq": 1.561,
+        "spend": 1135.78,
+        "clicks": 359,
+        "conv": 10,
+        "cvr": 0.02786
+      },
+      {
+        "day_ago": 9,
+        "ctr": 0.02801,
+        "freq": 1.76,
+        "spend": 1130.88,
+        "clicks": 237,
+        "conv": 13,
+        "cvr": 0.05485
+      },
+      {
+        "day_ago": 8,
+        "ctr": 0.02716,
+        "freq": 1.597,
+        "spend": 700.07,
+        "clicks": 173,
+        "conv": 9,
+        "cvr": 0.05202
+      },
+      {
+        "day_ago": 7,
+        "ctr": 0.02453,
+        "freq": 2.052,
+        "spend": 1136.59,
+        "clicks": 224,
+        "conv": 11,
+        "cvr": 0.04911
+      },
+      {
+        "day_ago": 6,
+        "ctr": 0.02535,
+        "freq": 2.374,
+        "spend": 927.43,
+        "clicks": 230,
+        "conv": 10,
+        "cvr": 0.04348
+      },
+      {
+        "day_ago": 5,
+        "ctr": 0.02705,
+        "freq": 2.481,
+        "spend": 1439.72,
+        "clicks": 333,
+        "conv": 15,
+        "cvr": 0.04505
+      },
+      {
+        "day_ago": 4,
+        "ctr": 0.02625,
+        "freq": 1.763,
+        "spend": 1606.59,
+        "clicks": 316,
+        "conv": 14,
+        "cvr": 0.0443
+      },
+      {
+        "day_ago": 3,
+        "ctr": 0.02616,
+        "freq": 2.237,
+        "spend": 1050.54,
+        "clicks": 244,
+        "conv": 9,
+        "cvr": 0.03689
+      },
+      {
+        "day_ago": 2,
+        "ctr": 0.02763,
+        "freq": 1.441,
+        "spend": 998.75,
+        "clicks": 344,
+        "conv": 17,
+        "cvr": 0.04942
+      },
+      {
+        "day_ago": 1,
+        "ctr": 0.02726,
+        "freq": 1.664,
+        "spend": 1190.64,
+        "clicks": 344,
+        "conv": 19,
+        "cvr": 0.05523
+      }
+    ]
+  },
+  {
+    "id": "CR023",
+    "campaign_id": "C402",
+    "channel": "baidu",
+    "title": "干纹细纹克星实测",
+    "format": "图文卡片",
+    "series": [
+      {
+        "day_ago": 14,
+        "ctr": 0.02242,
+        "freq": 2.234,
+        "spend": 1453.54,
+        "clicks": 336,
+        "conv": 18,
+        "cvr": 0.05357
+      },
+      {
+        "day_ago": 13,
+        "ctr": 0.02483,
+        "freq": 1.795,
+        "spend": 1297.82,
+        "clicks": 401,
+        "conv": 18,
+        "cvr": 0.04489
+      },
+      {
+        "day_ago": 12,
+        "ctr": 0.02288,
+        "freq": 1.624,
+        "spend": 1598.8,
+        "clicks": 411,
+        "conv": 23,
+        "cvr": 0.05596
+      },
+      {
+        "day_ago": 11,
+        "ctr": 0.02569,
+        "freq": 2.103,
+        "spend": 1203.04,
+        "clicks": 373,
+        "conv": 18,
+        "cvr": 0.04826
+      },
+      {
+        "day_ago": 10,
+        "ctr": 0.02231,
+        "freq": 1.872,
+        "spend": 886.17,
+        "clicks": 274,
+        "conv": 15,
+        "cvr": 0.05474
+      },
+      {
+        "day_ago": 9,
+        "ctr": 0.02387,
+        "freq": 2.402,
+        "spend": 1167.34,
+        "clicks": 258,
+        "conv": 8,
+        "cvr": 0.03101
+      },
+      {
+        "day_ago": 8,
+        "ctr": 0.02542,
+        "freq": 2.091,
+        "spend": 1243.42,
+        "clicks": 239,
+        "conv": 11,
+        "cvr": 0.04603
+      },
+      {
+        "day_ago": 7,
+        "ctr": 0.02429,
+        "freq": 1.443,
+        "spend": 1632.04,
+        "clicks": 435,
+        "conv": 21,
+        "cvr": 0.04828
+      },
+      {
+        "day_ago": 6,
+        "ctr": 0.02436,
+        "freq": 2.357,
+        "spend": 716.06,
+        "clicks": 142,
+        "conv": 5,
+        "cvr": 0.03521
+      },
+      {
+        "day_ago": 5,
+        "ctr": 0.02253,
+        "freq": 1.693,
+        "spend": 1375.54,
+        "clicks": 298,
+        "conv": 11,
+        "cvr": 0.03691
+      },
+      {
+        "day_ago": 4,
+        "ctr": 0.02505,
+        "freq": 2.167,
+        "spend": 879.35,
+        "clicks": 272,
+        "conv": 12,
+        "cvr": 0.04412
+      },
+      {
+        "day_ago": 3,
+        "ctr": 0.02228,
+        "freq": 2.215,
+        "spend": 1348.97,
+        "clicks": 270,
+        "conv": 10,
+        "cvr": 0.03704
+      },
+      {
+        "day_ago": 2,
+        "ctr": 0.02315,
+        "freq": 2.308,
+        "spend": 1452.73,
+        "clicks": 296,
+        "conv": 16,
+        "cvr": 0.05405
+      },
+      {
+        "day_ago": 1,
+        "ctr": 0.02538,
+        "freq": 1.752,
+        "spend": 758.45,
+        "clicks": 254,
+        "conv": 8,
+        "cvr": 0.0315
+      }
+    ]
+  },
+  {
+    "id": "CR024",
+    "campaign_id": "C402",
+    "channel": "baidu",
+    "title": "秋冬精华选购避坑",
+    "format": "直播切片",
+    "series": [
+      {
+        "day_ago": 14,
+        "ctr": 0.02593,
+        "freq": 1.565,
+        "spend": 815.3,
+        "clicks": 230,
+        "conv": 7,
+        "cvr": 0.03043
+      },
+      {
+        "day_ago": 13,
+        "ctr": 0.02479,
+        "freq": 1.821,
+        "spend": 642.44,
+        "clicks": 172,
+        "conv": 8,
+        "cvr": 0.04651
+      },
+      {
+        "day_ago": 12,
+        "ctr": 0.02511,
+        "freq": 1.958,
+        "spend": 1183.01,
+        "clicks": 309,
+        "conv": 14,
+        "cvr": 0.04531
+      },
+      {
+        "day_ago": 11,
+        "ctr": 0.02546,
+        "freq": 2.161,
+        "spend": 1228.94,
+        "clicks": 297,
+        "conv": 8,
+        "cvr": 0.02694
+      },
+      {
+        "day_ago": 10,
+        "ctr": 0.02389,
+        "freq": 2.434,
+        "spend": 1018.68,
+        "clicks": 297,
+        "conv": 13,
+        "cvr": 0.04377
+      },
+      {
+        "day_ago": 9,
+        "ctr": 0.02236,
+        "freq": 2.531,
+        "spend": 894.68,
+        "clicks": 195,
+        "conv": 9,
+        "cvr": 0.04615
+      },
+      {
+        "day_ago": 8,
+        "ctr": 0.02239,
+        "freq": 2.73,
+        "spend": 1288.11,
+        "clicks": 260,
+        "conv": 14,
+        "cvr": 0.05385
+      },
+      {
+        "day_ago": 7,
+        "ctr": 0.02178,
+        "freq": 2.916,
+        "spend": 1595.86,
+        "clicks": 324,
+        "conv": 14,
+        "cvr": 0.04321
+      },
+      {
+        "day_ago": 6,
+        "ctr": 0.0209,
+        "freq": 3.212,
+        "spend": 913.44,
+        "clicks": 308,
+        "conv": 9,
+        "cvr": 0.02922
+      },
+      {
+        "day_ago": 5,
+        "ctr": 0.02082,
+        "freq": 3.418,
+        "spend": 1112.75,
+        "clicks": 311,
+        "conv": 11,
+        "cvr": 0.03537
+      },
+      {
+        "day_ago": 4,
+        "ctr": 0.01966,
+        "freq": 3.687,
+        "spend": 822.33,
+        "clicks": 283,
+        "conv": 15,
+        "cvr": 0.053
+      },
+      {
+        "day_ago": 3,
+        "ctr": 0.01982,
+        "freq": 3.705,
+        "spend": 1474.64,
+        "clicks": 495,
+        "conv": 16,
+        "cvr": 0.03232
+      },
+      {
+        "day_ago": 2,
+        "ctr": 0.01919,
+        "freq": 3.986,
+        "spend": 1178.09,
+        "clicks": 299,
+        "conv": 16,
+        "cvr": 0.05351
+      },
+      {
+        "day_ago": 1,
+        "ctr": 0.01793,
+        "freq": 4.15,
+        "spend": 766.75,
+        "clicks": 165,
+        "conv": 8,
+        "cvr": 0.04848
+      }
+    ]
+  },
+  {
+    "id": "CR025",
+    "campaign_id": "C501",
+    "channel": "google",
+    "title": "跨境套组限时免邮",
+    "format": "竖版短视频",
+    "series": [
+      {
+        "day_ago": 14,
+        "ctr": 0.02062,
+        "freq": 1.589,
+        "spend": 1938.96,
+        "clicks": 592,
+        "conv": 33,
+        "cvr": 0.05574
+      },
+      {
+        "day_ago": 13,
+        "ctr": 0.01932,
+        "freq": 1.784,
+        "spend": 4088.1,
+        "clicks": 981,
+        "conv": 35,
+        "cvr": 0.03568
+      },
+      {
+        "day_ago": 12,
+        "ctr": 0.01875,
+        "freq": 1.909,
+        "spend": 3091.37,
+        "clicks": 647,
+        "conv": 28,
+        "cvr": 0.04328
+      },
+      {
+        "day_ago": 11,
+        "ctr": 0.01791,
+        "freq": 2.21,
+        "spend": 5093.06,
+        "clicks": 1565,
+        "conv": 77,
+        "cvr": 0.0492
+      },
+      {
+        "day_ago": 10,
+        "ctr": 0.01659,
+        "freq": 2.429,
+        "spend": 5050.14,
+        "clicks": 1193,
+        "conv": 40,
+        "cvr": 0.03353
+      },
+      {
+        "day_ago": 9,
+        "ctr": 0.01619,
+        "freq": 2.531,
+        "spend": 4529.58,
+        "clicks": 1027,
+        "conv": 42,
+        "cvr": 0.0409
+      },
+      {
+        "day_ago": 8,
+        "ctr": 0.01578,
+        "freq": 2.748,
+        "spend": 3805.81,
+        "clicks": 1301,
+        "conv": 56,
+        "cvr": 0.04304
+      },
+      {
+        "day_ago": 7,
+        "ctr": 0.01434,
+        "freq": 3.059,
+        "spend": 2984.72,
+        "clicks": 751,
+        "conv": 23,
+        "cvr": 0.03063
+      },
+      {
+        "day_ago": 6,
+        "ctr": 0.01436,
+        "freq": 3.144,
+        "spend": 5092.69,
+        "clicks": 1260,
+        "conv": 63,
+        "cvr": 0.05
+      },
+      {
+        "day_ago": 5,
+        "ctr": 0.0131,
+        "freq": 3.415,
+        "spend": 3234.48,
+        "clicks": 876,
+        "conv": 29,
+        "cvr": 0.03311
+      },
+      {
+        "day_ago": 4,
+        "ctr": 0.01287,
+        "freq": 3.636,
+        "spend": 2413.73,
+        "clicks": 551,
+        "conv": 21,
+        "cvr": 0.03811
+      },
+      {
+        "day_ago": 3,
+        "ctr": 0.01179,
+        "freq": 3.701,
+        "spend": 2612.4,
+        "clicks": 666,
+        "conv": 37,
+        "cvr": 0.05556
+      },
+      {
+        "day_ago": 2,
+        "ctr": 0.01136,
+        "freq": 4.031,
+        "spend": 3091.4,
+        "clicks": 597,
+        "conv": 24,
+        "cvr": 0.0402
+      },
+      {
+        "day_ago": 1,
+        "ctr": 0.0108,
+        "freq": 4.294,
+        "spend": 3539.15,
+        "clicks": 1073,
+        "conv": 48,
+        "cvr": 0.04473
+      }
+    ]
+  },
+  {
+    "id": "CR026",
+    "campaign_id": "C501",
+    "channel": "google",
+    "title": "黑五返场最后48小时",
+    "format": "图文卡片",
+    "series": [
+      {
+        "day_ago": 14,
+        "ctr": 0.0216,
+        "freq": 1.826,
+        "spend": 2002.9,
+        "clicks": 403,
+        "conv": 12,
+        "cvr": 0.02978
+      },
+      {
+        "day_ago": 13,
+        "ctr": 0.0209,
+        "freq": 1.956,
+        "spend": 4640.3,
+        "clicks": 1257,
+        "conv": 55,
+        "cvr": 0.04375
+      },
+      {
+        "day_ago": 12,
+        "ctr": 0.02309,
+        "freq": 1.774,
+        "spend": 4405.0,
+        "clicks": 1425,
+        "conv": 50,
+        "cvr": 0.03509
+      },
+      {
+        "day_ago": 11,
+        "ctr": 0.02257,
+        "freq": 2.115,
+        "spend": 4127.85,
+        "clicks": 865,
+        "conv": 30,
+        "cvr": 0.03468
+      },
+      {
+        "day_ago": 10,
+        "ctr": 0.02103,
+        "freq": 2.357,
+        "spend": 2145.45,
+        "clicks": 550,
+        "conv": 31,
+        "cvr": 0.05636
+      },
+      {
+        "day_ago": 9,
+        "ctr": 0.0211,
+        "freq": 2.283,
+        "spend": 5034.59,
+        "clicks": 1286,
+        "conv": 38,
+        "cvr": 0.02955
+      },
+      {
+        "day_ago": 8,
+        "ctr": 0.02108,
+        "freq": 2.495,
+        "spend": 4436.58,
+        "clicks": 938,
+        "conv": 42,
+        "cvr": 0.04478
+      },
+      {
+        "day_ago": 7,
+        "ctr": 0.02033,
+        "freq": 1.528,
+        "spend": 2765.82,
+        "clicks": 872,
+        "conv": 35,
+        "cvr": 0.04014
+      },
+      {
+        "day_ago": 6,
+        "ctr": 0.02177,
+        "freq": 2.32,
+        "spend": 3962.41,
+        "clicks": 1078,
+        "conv": 39,
+        "cvr": 0.03618
+      },
+      {
+        "day_ago": 5,
+        "ctr": 0.02287,
+        "freq": 2.49,
+        "spend": 3983.45,
+        "clicks": 962,
+        "conv": 36,
+        "cvr": 0.03742
+      },
+      {
+        "day_ago": 4,
+        "ctr": 0.02265,
+        "freq": 1.512,
+        "spend": 2917.47,
+        "clicks": 769,
+        "conv": 25,
+        "cvr": 0.03251
+      },
+      {
+        "day_ago": 3,
+        "ctr": 0.02345,
+        "freq": 1.403,
+        "spend": 2467.22,
+        "clicks": 557,
+        "conv": 18,
+        "cvr": 0.03232
+      },
+      {
+        "day_ago": 2,
+        "ctr": 0.02154,
+        "freq": 2.258,
+        "spend": 3387.2,
+        "clicks": 739,
+        "conv": 23,
+        "cvr": 0.03112
+      },
+      {
+        "day_ago": 1,
+        "ctr": 0.02173,
+        "freq": 2.175,
+        "spend": 3347.4,
+        "clicks": 1018,
+        "conv": 40,
+        "cvr": 0.03929
+      }
+    ]
+  },
+  {
+    "id": "CR027",
+    "campaign_id": "C501",
+    "channel": "google",
+    "title": "明星单品买赠礼遇",
+    "format": "直播切片",
+    "series": [
+      {
+        "day_ago": 14,
+        "ctr": 0.0307,
+        "freq": 1.574,
+        "spend": 3450.73,
+        "clicks": 673,
+        "conv": 30,
+        "cvr": 0.04458
+      },
+      {
+        "day_ago": 13,
+        "ctr": 0.0328,
+        "freq": 1.706,
+        "spend": 2107.18,
+        "clicks": 501,
+        "conv": 20,
+        "cvr": 0.03992
+      },
+      {
+        "day_ago": 12,
+        "ctr": 0.0302,
+        "freq": 1.954,
+        "spend": 4411.98,
+        "clicks": 901,
+        "conv": 38,
+        "cvr": 0.04218
+      },
+      {
+        "day_ago": 11,
+        "ctr": 0.02926,
+        "freq": 2.215,
+        "spend": 4213.47,
+        "clicks": 1434,
+        "conv": 59,
+        "cvr": 0.04114
+      },
+      {
+        "day_ago": 10,
+        "ctr": 0.03037,
+        "freq": 2.36,
+        "spend": 4755.44,
+        "clicks": 1605,
+        "conv": 78,
+        "cvr": 0.0486
+      },
+      {
+        "day_ago": 9,
+        "ctr": 0.02834,
+        "freq": 2.668,
+        "spend": 1840.17,
+        "clicks": 472,
+        "conv": 18,
+        "cvr": 0.03814
+      },
+      {
+        "day_ago": 8,
+        "ctr": 0.02821,
+        "freq": 2.773,
+        "spend": 3058.79,
+        "clicks": 589,
+        "conv": 21,
+        "cvr": 0.03565
+      },
+      {
+        "day_ago": 7,
+        "ctr": 0.026,
+        "freq": 2.945,
+        "spend": 4388.81,
+        "clicks": 1083,
+        "conv": 37,
+        "cvr": 0.03416
+      },
+      {
+        "day_ago": 6,
+        "ctr": 0.02622,
+        "freq": 3.197,
+        "spend": 5060.52,
+        "clicks": 1181,
+        "conv": 51,
+        "cvr": 0.04318
+      },
+      {
+        "day_ago": 5,
+        "ctr": 0.02487,
+        "freq": 3.396,
+        "spend": 4304.14,
+        "clicks": 940,
+        "conv": 38,
+        "cvr": 0.04043
+      },
+      {
+        "day_ago": 4,
+        "ctr": 0.02603,
+        "freq": 3.667,
+        "spend": 2943.68,
+        "clicks": 784,
+        "conv": 42,
+        "cvr": 0.05357
+      },
+      {
+        "day_ago": 3,
+        "ctr": 0.02452,
+        "freq": 3.719,
+        "spend": 4139.54,
+        "clicks": 800,
+        "conv": 22,
+        "cvr": 0.0275
+      },
+      {
+        "day_ago": 2,
+        "ctr": 0.02393,
+        "freq": 4.016,
+        "spend": 4747.77,
+        "clicks": 937,
+        "conv": 36,
+        "cvr": 0.03842
+      },
+      {
+        "day_ago": 1,
+        "ctr": 0.02291,
+        "freq": 4.255,
+        "spend": 3379.88,
+        "clicks": 876,
+        "conv": 27,
+        "cvr": 0.03082
+      }
+    ]
+  },
+  {
+    "id": "CR028",
+    "campaign_id": "C502",
+    "channel": "google",
+    "title": "品牌官方直邮保障",
+    "format": "竖版短视频",
+    "series": [
+      {
+        "day_ago": 14,
+        "ctr": 0.02181,
+        "freq": 1.418,
+        "spend": 2549.06,
+        "clicks": 646,
+        "conv": 22,
+        "cvr": 0.03406
+      },
+      {
+        "day_ago": 13,
+        "ctr": 0.02218,
+        "freq": 1.643,
+        "spend": 4040.55,
+        "clicks": 832,
+        "conv": 23,
+        "cvr": 0.02764
+      },
+      {
+        "day_ago": 12,
+        "ctr": 0.02118,
+        "freq": 2.322,
+        "spend": 3046.49,
+        "clicks": 788,
+        "conv": 42,
+        "cvr": 0.0533
+      },
+      {
+        "day_ago": 11,
+        "ctr": 0.02039,
+        "freq": 1.82,
+        "spend": 3108.39,
+        "clicks": 772,
+        "conv": 41,
+        "cvr": 0.05311
+      },
+      {
+        "day_ago": 10,
+        "ctr": 0.02116,
+        "freq": 1.724,
+        "spend": 2229.95,
+        "clicks": 607,
+        "conv": 18,
+        "cvr": 0.02965
+      },
+      {
+        "day_ago": 9,
+        "ctr": 0.0202,
+        "freq": 1.894,
+        "spend": 4489.84,
+        "clicks": 1305,
+        "conv": 58,
+        "cvr": 0.04444
+      },
+      {
+        "day_ago": 8,
+        "ctr": 0.02223,
+        "freq": 2.07,
+        "spend": 1808.45,
+        "clicks": 427,
+        "conv": 23,
+        "cvr": 0.05386
+      },
+      {
+        "day_ago": 7,
+        "ctr": 0.02167,
+        "freq": 2.476,
+        "spend": 4700.25,
+        "clicks": 938,
+        "conv": 33,
+        "cvr": 0.03518
+      },
+      {
+        "day_ago": 6,
+        "ctr": 0.02149,
+        "freq": 2.053,
+        "spend": 3511.29,
+        "clicks": 719,
+        "conv": 28,
+        "cvr": 0.03894
+      },
+      {
+        "day_ago": 5,
+        "ctr": 0.02238,
+        "freq": 1.475,
+        "spend": 4100.04,
+        "clicks": 865,
+        "conv": 31,
+        "cvr": 0.03584
+      },
+      {
+        "day_ago": 4,
+        "ctr": 0.02288,
+        "freq": 2.112,
+        "spend": 4717.8,
+        "clicks": 1491,
+        "conv": 57,
+        "cvr": 0.03823
+      },
+      {
+        "day_ago": 3,
+        "ctr": 0.02334,
+        "freq": 2.014,
+        "spend": 4711.83,
+        "clicks": 1058,
+        "conv": 41,
+        "cvr": 0.03875
+      },
+      {
+        "day_ago": 2,
+        "ctr": 0.02106,
+        "freq": 1.813,
+        "spend": 5052.06,
+        "clicks": 1421,
+        "conv": 67,
+        "cvr": 0.04715
+      },
+      {
+        "day_ago": 1,
+        "ctr": 0.02293,
+        "freq": 1.696,
+        "spend": 3323.06,
+        "clicks": 962,
+        "conv": 30,
+        "cvr": 0.03119
+      }
+    ]
+  },
+  {
+    "id": "CR029",
+    "campaign_id": "C502",
+    "channel": "google",
+    "title": "新客首单立减券",
+    "format": "图文卡片",
+    "series": [
+      {
+        "day_ago": 14,
+        "ctr": 0.02149,
+        "freq": 1.888,
+        "spend": 2448.21,
+        "clicks": 480,
+        "conv": 23,
+        "cvr": 0.04792
+      },
+      {
+        "day_ago": 13,
+        "ctr": 0.02078,
+        "freq": 2.489,
+        "spend": 4481.8,
+        "clicks": 935,
+        "conv": 30,
+        "cvr": 0.03209
+      },
+      {
+        "day_ago": 12,
+        "ctr": 0.02339,
+        "freq": 1.68,
+        "spend": 2764.7,
+        "clicks": 543,
+        "conv": 17,
+        "cvr": 0.03131
+      },
+      {
+        "day_ago": 11,
+        "ctr": 0.0233,
+        "freq": 1.857,
+        "spend": 3366.47,
+        "clicks": 1187,
+        "conv": 45,
+        "cvr": 0.03791
+      },
+      {
+        "day_ago": 10,
+        "ctr": 0.02184,
+        "freq": 2.389,
+        "spend": 2568.76,
+        "clicks": 556,
+        "conv": 21,
+        "cvr": 0.03777
+      },
+      {
+        "day_ago": 9,
+        "ctr": 0.02132,
+        "freq": 1.834,
+        "spend": 5061.51,
+        "clicks": 1004,
+        "conv": 57,
+        "cvr": 0.05677
+      },
+      {
+        "day_ago": 8,
+        "ctr": 0.02127,
+        "freq": 1.634,
+        "spend": 3871.12,
+        "clicks": 793,
+        "conv": 29,
+        "cvr": 0.03657
+      },
+      {
+        "day_ago": 7,
+        "ctr": 0.02112,
+        "freq": 2.207,
+        "spend": 4361.26,
+        "clicks": 845,
+        "conv": 48,
+        "cvr": 0.0568
+      },
+      {
+        "day_ago": 6,
+        "ctr": 0.0235,
+        "freq": 1.433,
+        "spend": 2071.19,
+        "clicks": 648,
+        "conv": 28,
+        "cvr": 0.04321
+      },
+      {
+        "day_ago": 5,
+        "ctr": 0.02156,
+        "freq": 2.208,
+        "spend": 3245.42,
+        "clicks": 993,
+        "conv": 51,
+        "cvr": 0.05136
+      },
+      {
+        "day_ago": 4,
+        "ctr": 0.02255,
+        "freq": 1.561,
+        "spend": 4040.42,
+        "clicks": 779,
+        "conv": 41,
+        "cvr": 0.05263
+      },
+      {
+        "day_ago": 3,
+        "ctr": 0.02295,
+        "freq": 1.597,
+        "spend": 2682.5,
+        "clicks": 745,
+        "conv": 21,
+        "cvr": 0.02819
+      },
+      {
+        "day_ago": 2,
+        "ctr": 0.02387,
+        "freq": 1.528,
+        "spend": 4140.66,
+        "clicks": 1151,
+        "conv": 36,
+        "cvr": 0.03128
+      },
+      {
+        "day_ago": 1,
+        "ctr": 0.0225,
+        "freq": 1.716,
+        "spend": 4821.22,
+        "clicks": 927,
+        "conv": 50,
+        "cvr": 0.05394
+      }
+    ]
+  },
+  {
+    "id": "CR030",
+    "campaign_id": "C502",
+    "channel": "google",
+    "title": "官网套装独享价",
+    "format": "直播切片",
+    "series": [
+      {
+        "day_ago": 14,
+        "ctr": 0.01911,
+        "freq": 1.62,
+        "spend": 3518.69,
+        "clicks": 1087,
+        "conv": 40,
+        "cvr": 0.0368
+      },
+      {
+        "day_ago": 13,
+        "ctr": 0.01865,
+        "freq": 1.809,
+        "spend": 4623.02,
+        "clicks": 985,
+        "conv": 35,
+        "cvr": 0.03553
+      },
+      {
+        "day_ago": 12,
+        "ctr": 0.01843,
+        "freq": 1.945,
+        "spend": 2106.64,
+        "clicks": 733,
+        "conv": 23,
+        "cvr": 0.03138
+      },
+      {
+        "day_ago": 11,
+        "ctr": 0.01733,
+        "freq": 2.241,
+        "spend": 3074.19,
+        "clicks": 887,
+        "conv": 25,
+        "cvr": 0.02818
+      },
+      {
+        "day_ago": 10,
+        "ctr": 0.016,
+        "freq": 2.469,
+        "spend": 3160.23,
+        "clicks": 791,
+        "conv": 23,
+        "cvr": 0.02908
+      },
+      {
+        "day_ago": 9,
+        "ctr": 0.0158,
+        "freq": 2.531,
+        "spend": 2221.18,
+        "clicks": 708,
+        "conv": 26,
+        "cvr": 0.03672
+      },
+      {
+        "day_ago": 8,
+        "ctr": 0.01426,
+        "freq": 2.863,
+        "spend": 4976.55,
+        "clicks": 1735,
+        "conv": 79,
+        "cvr": 0.04553
+      },
+      {
+        "day_ago": 7,
+        "ctr": 0.015,
+        "freq": 2.93,
+        "spend": 2649.98,
+        "clicks": 574,
+        "conv": 32,
+        "cvr": 0.05575
+      },
+      {
+        "day_ago": 6,
+        "ctr": 0.01362,
+        "freq": 3.126,
+        "spend": 4610.92,
+        "clicks": 1502,
+        "conv": 66,
+        "cvr": 0.04394
+      },
+      {
+        "day_ago": 5,
+        "ctr": 0.01337,
+        "freq": 3.479,
+        "spend": 3251.74,
+        "clicks": 971,
+        "conv": 49,
+        "cvr": 0.05046
+      },
+      {
+        "day_ago": 4,
+        "ctr": 0.01239,
+        "freq": 3.526,
+        "spend": 4057.46,
+        "clicks": 968,
+        "conv": 54,
+        "cvr": 0.05579
+      },
+      {
+        "day_ago": 3,
+        "ctr": 0.01161,
+        "freq": 3.731,
+        "spend": 1990.19,
+        "clicks": 497,
+        "conv": 25,
+        "cvr": 0.0503
+      },
+      {
+        "day_ago": 2,
+        "ctr": 0.01101,
+        "freq": 4.091,
+        "spend": 4810.16,
+        "clicks": 1289,
+        "conv": 47,
+        "cvr": 0.03646
+      },
+      {
+        "day_ago": 1,
+        "ctr": 0.01048,
+        "freq": 4.221,
+        "spend": 2043.26,
+        "clicks": 554,
+        "conv": 17,
+        "cvr": 0.03069
+      }
+    ]
+  },
+  {
+    "id": "CR031",
+    "campaign_id": "C601",
+    "channel": "meta",
+    "title": "Before/After 14天对比",
+    "format": "竖版短视频",
+    "series": [
+      {
+        "day_ago": 14,
+        "ctr": 0.03529,
+        "freq": 2.159,
+        "spend": 2371.53,
+        "clicks": 524,
+        "conv": 23,
+        "cvr": 0.04389
+      },
+      {
+        "day_ago": 13,
+        "ctr": 0.0364,
+        "freq": 2.045,
+        "spend": 2048.28,
+        "clicks": 580,
+        "conv": 18,
+        "cvr": 0.03103
+      },
+      {
+        "day_ago": 12,
+        "ctr": 0.03519,
+        "freq": 1.742,
+        "spend": 4612.42,
+        "clicks": 949,
+        "conv": 39,
+        "cvr": 0.0411
+      },
+      {
+        "day_ago": 11,
+        "ctr": 0.03579,
+        "freq": 1.557,
+        "spend": 4934.55,
+        "clicks": 1044,
+        "conv": 52,
+        "cvr": 0.04981
+      },
+      {
+        "day_ago": 10,
+        "ctr": 0.03543,
+        "freq": 1.473,
+        "spend": 4611.73,
+        "clicks": 1259,
+        "conv": 52,
+        "cvr": 0.0413
+      },
+      {
+        "day_ago": 9,
+        "ctr": 0.03704,
+        "freq": 2.487,
+        "spend": 2729.2,
+        "clicks": 696,
+        "conv": 39,
+        "cvr": 0.05603
+      },
+      {
+        "day_ago": 8,
+        "ctr": 0.03579,
+        "freq": 2.39,
+        "spend": 2250.51,
+        "clicks": 468,
+        "conv": 21,
+        "cvr": 0.04487
+      },
+      {
+        "day_ago": 7,
+        "ctr": 0.03306,
+        "freq": 1.647,
+        "spend": 5153.11,
+        "clicks": 1075,
+        "conv": 30,
+        "cvr": 0.02791
+      },
+      {
+        "day_ago": 6,
+        "ctr": 0.03684,
+        "freq": 2.264,
+        "spend": 2463.54,
+        "clicks": 489,
+        "conv": 23,
+        "cvr": 0.04703
+      },
+      {
+        "day_ago": 5,
+        "ctr": 0.03383,
+        "freq": 1.945,
+        "spend": 2273.56,
+        "clicks": 763,
+        "conv": 21,
+        "cvr": 0.02752
+      },
+      {
+        "day_ago": 4,
+        "ctr": 0.0353,
+        "freq": 1.873,
+        "spend": 3868.65,
+        "clicks": 783,
+        "conv": 22,
+        "cvr": 0.0281
+      },
+      {
+        "day_ago": 3,
+        "ctr": 0.03739,
+        "freq": 2.404,
+        "spend": 3458.74,
+        "clicks": 665,
+        "conv": 35,
+        "cvr": 0.05263
+      },
+      {
+        "day_ago": 2,
+        "ctr": 0.0336,
+        "freq": 2.165,
+        "spend": 1855.47,
+        "clicks": 559,
+        "conv": 16,
+        "cvr": 0.02862
+      },
+      {
+        "day_ago": 1,
+        "ctr": 0.03538,
+        "freq": 1.943,
+        "spend": 4956.88,
+        "clicks": 1050,
+        "conv": 45,
+        "cvr": 0.04286
+      }
+    ]
+  },
+  {
+    "id": "CR032",
+    "campaign_id": "C601",
+    "channel": "meta",
+    "title": "欧美博主梳妆台揭秘",
+    "format": "图文卡片",
+    "series": [
+      {
+        "day_ago": 14,
+        "ctr": 0.02938,
+        "freq": 2.314,
+        "spend": 2992.0,
+        "clicks": 703,
+        "conv": 32,
+        "cvr": 0.04552
+      },
+      {
+        "day_ago": 13,
+        "ctr": 0.02789,
+        "freq": 2.31,
+        "spend": 3790.69,
+        "clicks": 1305,
+        "conv": 43,
+        "cvr": 0.03295
+      },
+      {
+        "day_ago": 12,
+        "ctr": 0.02684,
+        "freq": 1.427,
+        "spend": 2970.79,
+        "clicks": 970,
+        "conv": 55,
+        "cvr": 0.0567
+      },
+      {
+        "day_ago": 11,
+        "ctr": 0.02822,
+        "freq": 2.005,
+        "spend": 2759.85,
+        "clicks": 802,
+        "conv": 25,
+        "cvr": 0.03117
+      },
+      {
+        "day_ago": 10,
+        "ctr": 0.02759,
+        "freq": 2.356,
+        "spend": 3732.15,
+        "clicks": 1057,
+        "conv": 56,
+        "cvr": 0.05298
+      },
+      {
+        "day_ago": 9,
+        "ctr": 0.02824,
+        "freq": 1.632,
+        "spend": 3582.56,
+        "clicks": 854,
+        "conv": 41,
+        "cvr": 0.04801
+      },
+      {
+        "day_ago": 8,
+        "ctr": 0.02886,
+        "freq": 1.646,
+        "spend": 2433.44,
+        "clicks": 758,
+        "conv": 27,
+        "cvr": 0.03562
+      },
+      {
+        "day_ago": 7,
+        "ctr": 0.029,
+        "freq": 2.451,
+        "spend": 4984.17,
+        "clicks": 1456,
+        "conv": 74,
+        "cvr": 0.05082
+      },
+      {
+        "day_ago": 6,
+        "ctr": 0.02923,
+        "freq": 2.436,
+        "spend": 2316.82,
+        "clicks": 501,
+        "conv": 20,
+        "cvr": 0.03992
+      },
+      {
+        "day_ago": 5,
+        "ctr": 0.02843,
+        "freq": 1.866,
+        "spend": 2511.53,
+        "clicks": 825,
+        "conv": 33,
+        "cvr": 0.04
+      },
+      {
+        "day_ago": 4,
+        "ctr": 0.02562,
+        "freq": 1.938,
+        "spend": 4933.78,
+        "clicks": 1348,
+        "conv": 71,
+        "cvr": 0.05267
+      },
+      {
+        "day_ago": 3,
+        "ctr": 0.02678,
+        "freq": 1.677,
+        "spend": 2429.33,
+        "clicks": 514,
+        "conv": 18,
+        "cvr": 0.03502
+      },
+      {
+        "day_ago": 2,
+        "ctr": 0.02847,
+        "freq": 1.664,
+        "spend": 3310.11,
+        "clicks": 766,
+        "conv": 37,
+        "cvr": 0.0483
+      },
+      {
+        "day_ago": 1,
+        "ctr": 0.0296,
+        "freq": 2.309,
+        "spend": 4079.63,
+        "clicks": 1255,
+        "conv": 35,
+        "cvr": 0.02789
+      }
+    ]
+  },
+  {
+    "id": "CR033",
+    "campaign_id": "C601",
+    "channel": "meta",
+    "title": "回购用户真实评价墙",
+    "format": "直播切片",
+    "series": [
+      {
+        "day_ago": 14,
+        "ctr": 0.02462,
+        "freq": 1.651,
+        "spend": 5179.75,
+        "clicks": 1268,
+        "conv": 68,
+        "cvr": 0.05363
+      },
+      {
+        "day_ago": 13,
+        "ctr": 0.02496,
+        "freq": 1.717,
+        "spend": 2645.8,
+        "clicks": 851,
+        "conv": 28,
+        "cvr": 0.0329
+      },
+      {
+        "day_ago": 12,
+        "ctr": 0.02415,
+        "freq": 1.992,
+        "spend": 1897.63,
+        "clicks": 512,
+        "conv": 27,
+        "cvr": 0.05273
+      },
+      {
+        "day_ago": 11,
+        "ctr": 0.02337,
+        "freq": 2.231,
+        "spend": 4099.76,
+        "clicks": 806,
+        "conv": 25,
+        "cvr": 0.03102
+      },
+      {
+        "day_ago": 10,
+        "ctr": 0.02279,
+        "freq": 2.438,
+        "spend": 3286.74,
+        "clicks": 844,
+        "conv": 32,
+        "cvr": 0.03791
+      },
+      {
+        "day_ago": 9,
+        "ctr": 0.02199,
+        "freq": 2.628,
+        "spend": 2196.18,
+        "clicks": 565,
+        "conv": 25,
+        "cvr": 0.04425
+      },
+      {
+        "day_ago": 8,
+        "ctr": 0.02128,
+        "freq": 2.848,
+        "spend": 3227.68,
+        "clicks": 813,
+        "conv": 46,
+        "cvr": 0.05658
+      },
+      {
+        "day_ago": 7,
+        "ctr": 0.02221,
+        "freq": 3.019,
+        "spend": 5114.53,
+        "clicks": 1307,
+        "conv": 57,
+        "cvr": 0.04361
+      },
+      {
+        "day_ago": 6,
+        "ctr": 0.01985,
+        "freq": 3.287,
+        "spend": 3063.71,
+        "clicks": 677,
+        "conv": 31,
+        "cvr": 0.04579
+      },
+      {
+        "day_ago": 5,
+        "ctr": 0.02103,
+        "freq": 3.444,
+        "spend": 3988.43,
+        "clicks": 791,
+        "conv": 28,
+        "cvr": 0.0354
+      },
+      {
+        "day_ago": 4,
+        "ctr": 0.01949,
+        "freq": 3.65,
+        "spend": 4628.61,
+        "clicks": 1340,
+        "conv": 67,
+        "cvr": 0.05
+      },
+      {
+        "day_ago": 3,
+        "ctr": 0.01891,
+        "freq": 3.825,
+        "spend": 5017.94,
+        "clicks": 1565,
+        "conv": 90,
+        "cvr": 0.05751
+      },
+      {
+        "day_ago": 2,
+        "ctr": 0.0188,
+        "freq": 4.062,
+        "spend": 3794.87,
+        "clicks": 1203,
+        "conv": 52,
+        "cvr": 0.04323
+      },
+      {
+        "day_ago": 1,
+        "ctr": 0.0175,
+        "freq": 4.161,
+        "spend": 4357.77,
+        "clicks": 1045,
+        "conv": 30,
+        "cvr": 0.02871
+      }
+    ]
+  },
+  {
+    "id": "CR034",
+    "campaign_id": "C602",
+    "channel": "meta",
+    "title": "极简成分控必入",
+    "format": "竖版短视频",
+    "series": [
+      {
+        "day_ago": 14,
+        "ctr": 0.03355,
+        "freq": 2.45,
+        "spend": 2843.54,
+        "clicks": 674,
+        "conv": 34,
+        "cvr": 0.05045
+      },
+      {
+        "day_ago": 13,
+        "ctr": 0.03105,
+        "freq": 1.667,
+        "spend": 3890.33,
+        "clicks": 1183,
+        "conv": 62,
+        "cvr": 0.05241
+      },
+      {
+        "day_ago": 12,
+        "ctr": 0.03434,
+        "freq": 2.137,
+        "spend": 3235.24,
+        "clicks": 986,
+        "conv": 35,
+        "cvr": 0.0355
+      },
+      {
+        "day_ago": 11,
+        "ctr": 0.02947,
+        "freq": 1.576,
+        "spend": 5011.33,
+        "clicks": 1103,
+        "conv": 56,
+        "cvr": 0.05077
+      },
+      {
+        "day_ago": 10,
+        "ctr": 0.03327,
+        "freq": 1.731,
+        "spend": 3034.5,
+        "clicks": 761,
+        "conv": 28,
+        "cvr": 0.03679
+      },
+      {
+        "day_ago": 9,
+        "ctr": 0.03156,
+        "freq": 1.548,
+        "spend": 4497.83,
+        "clicks": 971,
+        "conv": 35,
+        "cvr": 0.03605
+      },
+      {
+        "day_ago": 8,
+        "ctr": 0.0302,
+        "freq": 2.064,
+        "spend": 2132.04,
+        "clicks": 655,
+        "conv": 35,
+        "cvr": 0.05344
+      },
+      {
+        "day_ago": 7,
+        "ctr": 0.03307,
+        "freq": 1.41,
+        "spend": 4422.89,
+        "clicks": 1195,
+        "conv": 40,
+        "cvr": 0.03347
+      },
+      {
+        "day_ago": 6,
+        "ctr": 0.02965,
+        "freq": 1.979,
+        "spend": 2944.87,
+        "clicks": 704,
+        "conv": 32,
+        "cvr": 0.04545
+      },
+      {
+        "day_ago": 5,
+        "ctr": 0.03168,
+        "freq": 1.697,
+        "spend": 4352.22,
+        "clicks": 846,
+        "conv": 28,
+        "cvr": 0.0331
+      },
+      {
+        "day_ago": 4,
+        "ctr": 0.03274,
+        "freq": 2.135,
+        "spend": 2311.03,
+        "clicks": 644,
+        "conv": 20,
+        "cvr": 0.03106
+      },
+      {
+        "day_ago": 3,
+        "ctr": 0.03319,
+        "freq": 1.737,
+        "spend": 2340.45,
+        "clicks": 622,
+        "conv": 30,
+        "cvr": 0.04823
+      },
+      {
+        "day_ago": 2,
+        "ctr": 0.03143,
+        "freq": 1.66,
+        "spend": 4302.79,
+        "clicks": 1297,
+        "conv": 73,
+        "cvr": 0.05628
+      },
+      {
+        "day_ago": 1,
+        "ctr": 0.03076,
+        "freq": 1.927,
+        "spend": 4775.4,
+        "clicks": 1345,
+        "conv": 65,
+        "cvr": 0.04833
+      }
+    ]
+  },
+  {
+    "id": "CR035",
+    "campaign_id": "C602",
+    "channel": "meta",
+    "title": "旅行便携装上新",
+    "format": "图文卡片",
+    "series": [
+      {
+        "day_ago": 14,
+        "ctr": 0.01842,
+        "freq": 1.519,
+        "spend": 3735.87,
+        "clicks": 725,
+        "conv": 27,
+        "cvr": 0.03724
+      },
+      {
+        "day_ago": 13,
+        "ctr": 0.01709,
+        "freq": 1.776,
+        "spend": 3557.09,
+        "clicks": 731,
+        "conv": 31,
+        "cvr": 0.04241
+      },
+      {
+        "day_ago": 12,
+        "ctr": 0.01623,
+        "freq": 1.929,
+        "spend": 4893.16,
+        "clicks": 1608,
+        "conv": 60,
+        "cvr": 0.03731
+      },
+      {
+        "day_ago": 11,
+        "ctr": 0.01571,
+        "freq": 2.224,
+        "spend": 3481.26,
+        "clicks": 1099,
+        "conv": 54,
+        "cvr": 0.04914
+      },
+      {
+        "day_ago": 10,
+        "ctr": 0.0161,
+        "freq": 2.361,
+        "spend": 4430.29,
+        "clicks": 1128,
+        "conv": 40,
+        "cvr": 0.03546
+      },
+      {
+        "day_ago": 9,
+        "ctr": 0.01549,
+        "freq": 2.614,
+        "spend": 4293.8,
+        "clicks": 1176,
+        "conv": 38,
+        "cvr": 0.03231
+      },
+      {
+        "day_ago": 8,
+        "ctr": 0.01384,
+        "freq": 2.792,
+        "spend": 5187.91,
+        "clicks": 1832,
+        "conv": 82,
+        "cvr": 0.04476
+      },
+      {
+        "day_ago": 7,
+        "ctr": 0.01334,
+        "freq": 2.922,
+        "spend": 2269.9,
+        "clicks": 741,
+        "conv": 32,
+        "cvr": 0.04318
+      },
+      {
+        "day_ago": 6,
+        "ctr": 0.01347,
+        "freq": 3.259,
+        "spend": 3097.91,
+        "clicks": 945,
+        "conv": 35,
+        "cvr": 0.03704
+      },
+      {
+        "day_ago": 5,
+        "ctr": 0.01203,
+        "freq": 3.336,
+        "spend": 2315.36,
+        "clicks": 601,
+        "conv": 24,
+        "cvr": 0.03993
+      },
+      {
+        "day_ago": 4,
+        "ctr": 0.01225,
+        "freq": 3.531,
+        "spend": 4070.47,
+        "clicks": 1102,
+        "conv": 48,
+        "cvr": 0.04356
+      },
+      {
+        "day_ago": 3,
+        "ctr": 0.01167,
+        "freq": 3.885,
+        "spend": 4717.18,
+        "clicks": 1288,
+        "conv": 55,
+        "cvr": 0.0427
+      },
+      {
+        "day_ago": 2,
+        "ctr": 0.01005,
+        "freq": 3.937,
+        "spend": 3874.01,
+        "clicks": 1057,
+        "conv": 45,
+        "cvr": 0.04257
+      },
+      {
+        "day_ago": 1,
+        "ctr": 0.01011,
+        "freq": 4.25,
+        "spend": 4631.17,
+        "clicks": 1485,
+        "conv": 48,
+        "cvr": 0.03232
+      }
+    ]
+  },
+  {
+    "id": "CR036",
+    "campaign_id": "C602",
+    "channel": "meta",
+    "title": "闺蜜拼单第二件半价",
+    "format": "直播切片",
+    "series": [
+      {
+        "day_ago": 14,
+        "ctr": 0.02195,
+        "freq": 1.532,
+        "spend": 4685.08,
+        "clicks": 1554,
+        "conv": 82,
+        "cvr": 0.05277
+      },
+      {
+        "day_ago": 13,
+        "ctr": 0.02147,
+        "freq": 1.735,
+        "spend": 1897.74,
+        "clicks": 425,
+        "conv": 23,
+        "cvr": 0.05412
+      },
+      {
+        "day_ago": 12,
+        "ctr": 0.01972,
+        "freq": 1.989,
+        "spend": 2996.47,
+        "clicks": 913,
+        "conv": 46,
+        "cvr": 0.05038
+      },
+      {
+        "day_ago": 11,
+        "ctr": 0.01938,
+        "freq": 2.221,
+        "spend": 2196.82,
+        "clicks": 502,
+        "conv": 24,
+        "cvr": 0.04781
+      },
+      {
+        "day_ago": 10,
+        "ctr": 0.01844,
+        "freq": 2.372,
+        "spend": 4546.76,
+        "clicks": 1047,
+        "conv": 40,
+        "cvr": 0.0382
+      },
+      {
+        "day_ago": 9,
+        "ctr": 0.01965,
+        "freq": 2.603,
+        "spend": 5052.47,
+        "clicks": 1030,
+        "conv": 54,
+        "cvr": 0.05243
+      },
+      {
+        "day_ago": 8,
+        "ctr": 0.01923,
+        "freq": 2.893,
+        "spend": 4513.07,
+        "clicks": 1104,
+        "conv": 38,
+        "cvr": 0.03442
+      },
+      {
+        "day_ago": 7,
+        "ctr": 0.01813,
+        "freq": 3.084,
+        "spend": 3754.93,
+        "clicks": 1120,
+        "conv": 44,
+        "cvr": 0.03929
+      },
+      {
+        "day_ago": 6,
+        "ctr": 0.01759,
+        "freq": 3.136,
+        "spend": 2665.53,
+        "clicks": 638,
+        "conv": 26,
+        "cvr": 0.04075
+      },
+      {
+        "day_ago": 5,
+        "ctr": 0.01677,
+        "freq": 3.367,
+        "spend": 4497.83,
+        "clicks": 883,
+        "conv": 28,
+        "cvr": 0.03171
+      },
+      {
+        "day_ago": 4,
+        "ctr": 0.01675,
+        "freq": 3.617,
+        "spend": 3382.45,
+        "clicks": 762,
+        "conv": 23,
+        "cvr": 0.03018
+      },
+      {
+        "day_ago": 3,
+        "ctr": 0.016,
+        "freq": 3.866,
+        "spend": 4650.91,
+        "clicks": 1328,
+        "conv": 61,
+        "cvr": 0.04593
+      },
+      {
+        "day_ago": 2,
+        "ctr": 0.01532,
+        "freq": 3.909,
+        "spend": 2581.21,
+        "clicks": 718,
+        "conv": 34,
+        "cvr": 0.04735
+      },
+      {
+        "day_ago": 1,
+        "ctr": 0.01526,
+        "freq": 4.228,
+        "spend": 2317.02,
+        "clicks": 680,
+        "conv": 19,
+        "cvr": 0.02794
+      }
+    ]
+  }
+]

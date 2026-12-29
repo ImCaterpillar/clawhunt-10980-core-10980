@@ -1,0 +1,1442 @@
+[
+  {
+    "channel": "ocean",
+    "day_ago": 0,
+    "spend": 56923.47,
+    "clicks": 11810,
+    "conv": 512,
+    "revenue": 173174.14
+  },
+  {
+    "channel": "ocean",
+    "day_ago": 1,
+    "spend": 47867.96,
+    "clicks": 10493,
+    "conv": 448,
+    "revenue": 150727.04
+  },
+  {
+    "channel": "ocean",
+    "day_ago": 2,
+    "spend": 40385.05,
+    "clicks": 9770,
+    "conv": 364,
+    "revenue": 122660.16
+  },
+  {
+    "channel": "ocean",
+    "day_ago": 3,
+    "spend": 47664.13,
+    "clicks": 12557,
+    "conv": 426,
+    "revenue": 146556.76
+  },
+  {
+    "channel": "ocean",
+    "day_ago": 4,
+    "spend": 45700.07,
+    "clicks": 10390,
+    "conv": 413,
+    "revenue": 172083.4
+  },
+  {
+    "channel": "ocean",
+    "day_ago": 5,
+    "spend": 40239.41,
+    "clicks": 10830,
+    "conv": 457,
+    "revenue": 152477.73
+  },
+  {
+    "channel": "ocean",
+    "day_ago": 6,
+    "spend": 45487.8,
+    "clicks": 9589,
+    "conv": 340,
+    "revenue": 122123.97
+  },
+  {
+    "channel": "ocean",
+    "day_ago": 7,
+    "spend": 54539.14,
+    "clicks": 13568,
+    "conv": 510,
+    "revenue": 174926.5
+  },
+  {
+    "channel": "ocean",
+    "day_ago": 8,
+    "spend": 42175.99,
+    "clicks": 8605,
+    "conv": 364,
+    "revenue": 163023.14
+  },
+  {
+    "channel": "ocean",
+    "day_ago": 9,
+    "spend": 46068.4,
+    "clicks": 9923,
+    "conv": 368,
+    "revenue": 123329.61
+  },
+  {
+    "channel": "ocean",
+    "day_ago": 10,
+    "spend": 44974.76,
+    "clicks": 11424,
+    "conv": 439,
+    "revenue": 178855.75
+  },
+  {
+    "channel": "ocean",
+    "day_ago": 11,
+    "spend": 44243.04,
+    "clicks": 10562,
+    "conv": 426,
+    "revenue": 165391.04
+  },
+  {
+    "channel": "ocean",
+    "day_ago": 12,
+    "spend": 40208.04,
+    "clicks": 8559,
+    "conv": 356,
+    "revenue": 148903.23
+  },
+  {
+    "channel": "ocean",
+    "day_ago": 13,
+    "spend": 51505.42,
+    "clicks": 13899,
+    "conv": 585,
+    "revenue": 227672.97
+  },
+  {
+    "channel": "ocean",
+    "day_ago": 14,
+    "spend": 50440.24,
+    "clicks": 13428,
+    "conv": 507,
+    "revenue": 227783.3
+  },
+  {
+    "channel": "ocean",
+    "day_ago": 15,
+    "spend": 40771.93,
+    "clicks": 10434,
+    "conv": 427,
+    "revenue": 189965.14
+  },
+  {
+    "channel": "ocean",
+    "day_ago": 16,
+    "spend": 39221.97,
+    "clicks": 8987,
+    "conv": 329,
+    "revenue": 138155.0
+  },
+  {
+    "channel": "ocean",
+    "day_ago": 17,
+    "spend": 40368.98,
+    "clicks": 10091,
+    "conv": 389,
+    "revenue": 154395.77
+  },
+  {
+    "channel": "ocean",
+    "day_ago": 18,
+    "spend": 42213.78,
+    "clicks": 8965,
+    "conv": 292,
+    "revenue": 126276.08
+  },
+  {
+    "channel": "ocean",
+    "day_ago": 19,
+    "spend": 48676.27,
+    "clicks": 11156,
+    "conv": 384,
+    "revenue": 151591.9
+  },
+  {
+    "channel": "ocean",
+    "day_ago": 20,
+    "spend": 43520.43,
+    "clicks": 11530,
+    "conv": 409,
+    "revenue": 131093.42
+  },
+  {
+    "channel": "ocean",
+    "day_ago": 21,
+    "spend": 51491.96,
+    "clicks": 11667,
+    "conv": 484,
+    "revenue": 170340.52
+  },
+  {
+    "channel": "ocean",
+    "day_ago": 22,
+    "spend": 42614.37,
+    "clicks": 11802,
+    "conv": 385,
+    "revenue": 162457.94
+  },
+  {
+    "channel": "ocean",
+    "day_ago": 23,
+    "spend": 47721.69,
+    "clicks": 11683,
+    "conv": 429,
+    "revenue": 171660.6
+  },
+  {
+    "channel": "ocean",
+    "day_ago": 24,
+    "spend": 36875.86,
+    "clicks": 8960,
+    "conv": 366,
+    "revenue": 142999.03
+  },
+  {
+    "channel": "ocean",
+    "day_ago": 25,
+    "spend": 43471.64,
+    "clicks": 10604,
+    "conv": 395,
+    "revenue": 175880.79
+  },
+  {
+    "channel": "ocean",
+    "day_ago": 26,
+    "spend": 45524.79,
+    "clicks": 10673,
+    "conv": 462,
+    "revenue": 176423.19
+  },
+  {
+    "channel": "ocean",
+    "day_ago": 27,
+    "spend": 47773.83,
+    "clicks": 9570,
+    "conv": 321,
+    "revenue": 117851.06
+  },
+  {
+    "channel": "ocean",
+    "day_ago": 28,
+    "spend": 54759.22,
+    "clicks": 14218,
+    "conv": 488,
+    "revenue": 210288.83
+  },
+  {
+    "channel": "ocean",
+    "day_ago": 29,
+    "spend": 36322.15,
+    "clicks": 9866,
+    "conv": 427,
+    "revenue": 143965.01
+  },
+  {
+    "channel": "tencent",
+    "day_ago": 0,
+    "spend": 36189.22,
+    "clicks": 7548,
+    "conv": 260,
+    "revenue": 98848.69
+  },
+  {
+    "channel": "tencent",
+    "day_ago": 1,
+    "spend": 37376.49,
+    "clicks": 8274,
+    "conv": 237,
+    "revenue": 95236.29
+  },
+  {
+    "channel": "tencent",
+    "day_ago": 2,
+    "spend": 34965.01,
+    "clicks": 8875,
+    "conv": 258,
+    "revenue": 109894.53
+  },
+  {
+    "channel": "tencent",
+    "day_ago": 3,
+    "spend": 33913.07,
+    "clicks": 7753,
+    "conv": 215,
+    "revenue": 73610.02
+  },
+  {
+    "channel": "tencent",
+    "day_ago": 4,
+    "spend": 36552.94,
+    "clicks": 9416,
+    "conv": 289,
+    "revenue": 114525.46
+  },
+  {
+    "channel": "tencent",
+    "day_ago": 5,
+    "spend": 31904.45,
+    "clicks": 6383,
+    "conv": 200,
+    "revenue": 89737.45
+  },
+  {
+    "channel": "tencent",
+    "day_ago": 6,
+    "spend": 34376.8,
+    "clicks": 9104,
+    "conv": 281,
+    "revenue": 91752.6
+  },
+  {
+    "channel": "tencent",
+    "day_ago": 7,
+    "spend": 36753.87,
+    "clicks": 8855,
+    "conv": 269,
+    "revenue": 89385.11
+  },
+  {
+    "channel": "tencent",
+    "day_ago": 8,
+    "spend": 32901.11,
+    "clicks": 6636,
+    "conv": 207,
+    "revenue": 90696.56
+  },
+  {
+    "channel": "tencent",
+    "day_ago": 9,
+    "spend": 37710.3,
+    "clicks": 8063,
+    "conv": 243,
+    "revenue": 107354.34
+  },
+  {
+    "channel": "tencent",
+    "day_ago": 10,
+    "spend": 33097.17,
+    "clicks": 7009,
+    "conv": 201,
+    "revenue": 69437.45
+  },
+  {
+    "channel": "tencent",
+    "day_ago": 11,
+    "spend": 36266.03,
+    "clicks": 8492,
+    "conv": 267,
+    "revenue": 110435.57
+  },
+  {
+    "channel": "tencent",
+    "day_ago": 12,
+    "spend": 32047.0,
+    "clicks": 7303,
+    "conv": 239,
+    "revenue": 102505.12
+  },
+  {
+    "channel": "tencent",
+    "day_ago": 13,
+    "spend": 39888.76,
+    "clicks": 9948,
+    "conv": 295,
+    "revenue": 102015.55
+  },
+  {
+    "channel": "tencent",
+    "day_ago": 14,
+    "spend": 35407.47,
+    "clicks": 9797,
+    "conv": 277,
+    "revenue": 117910.34
+  },
+  {
+    "channel": "tencent",
+    "day_ago": 15,
+    "spend": 34800.34,
+    "clicks": 7978,
+    "conv": 240,
+    "revenue": 79555.78
+  },
+  {
+    "channel": "tencent",
+    "day_ago": 16,
+    "spend": 36207.58,
+    "clicks": 8250,
+    "conv": 267,
+    "revenue": 115338.55
+  },
+  {
+    "channel": "tencent",
+    "day_ago": 17,
+    "spend": 29335.53,
+    "clicks": 6230,
+    "conv": 204,
+    "revenue": 86832.02
+  },
+  {
+    "channel": "tencent",
+    "day_ago": 18,
+    "spend": 31637.59,
+    "clicks": 7000,
+    "conv": 243,
+    "revenue": 90225.92
+  },
+  {
+    "channel": "tencent",
+    "day_ago": 19,
+    "spend": 29132.86,
+    "clicks": 7626,
+    "conv": 247,
+    "revenue": 83133.51
+  },
+  {
+    "channel": "tencent",
+    "day_ago": 20,
+    "spend": 39934.66,
+    "clicks": 8342,
+    "conv": 258,
+    "revenue": 99631.7
+  },
+  {
+    "channel": "tencent",
+    "day_ago": 21,
+    "spend": 34064.23,
+    "clicks": 8391,
+    "conv": 243,
+    "revenue": 104080.23
+  },
+  {
+    "channel": "tencent",
+    "day_ago": 22,
+    "spend": 28608.05,
+    "clicks": 6265,
+    "conv": 204,
+    "revenue": 85648.86
+  },
+  {
+    "channel": "tencent",
+    "day_ago": 23,
+    "spend": 28075.41,
+    "clicks": 7739,
+    "conv": 247,
+    "revenue": 104712.23
+  },
+  {
+    "channel": "tencent",
+    "day_ago": 24,
+    "spend": 33833.6,
+    "clicks": 7830,
+    "conv": 270,
+    "revenue": 87390.46
+  },
+  {
+    "channel": "tencent",
+    "day_ago": 25,
+    "spend": 32874.73,
+    "clicks": 6859,
+    "conv": 211,
+    "revenue": 67597.65
+  },
+  {
+    "channel": "tencent",
+    "day_ago": 26,
+    "spend": 35665.03,
+    "clicks": 7332,
+    "conv": 257,
+    "revenue": 101331.69
+  },
+  {
+    "channel": "tencent",
+    "day_ago": 27,
+    "spend": 34085.24,
+    "clicks": 8836,
+    "conv": 309,
+    "revenue": 121966.01
+  },
+  {
+    "channel": "tencent",
+    "day_ago": 28,
+    "spend": 39337.96,
+    "clicks": 10313,
+    "conv": 324,
+    "revenue": 138010.96
+  },
+  {
+    "channel": "tencent",
+    "day_ago": 29,
+    "spend": 32878.76,
+    "clicks": 7294,
+    "conv": 239,
+    "revenue": 98536.04
+  },
+  {
+    "channel": "xiaohongshu",
+    "day_ago": 0,
+    "spend": 28039.9,
+    "clicks": 5719,
+    "conv": 224,
+    "revenue": 94288.14
+  },
+  {
+    "channel": "xiaohongshu",
+    "day_ago": 1,
+    "spend": 22982.67,
+    "clicks": 4924,
+    "conv": 166,
+    "revenue": 68891.74
+  },
+  {
+    "channel": "xiaohongshu",
+    "day_ago": 2,
+    "spend": 27403.29,
+    "clicks": 6823,
+    "conv": 207,
+    "revenue": 78270.64
+  },
+  {
+    "channel": "xiaohongshu",
+    "day_ago": 3,
+    "spend": 24674.56,
+    "clicks": 5247,
+    "conv": 174,
+    "revenue": 56534.16
+  },
+  {
+    "channel": "xiaohongshu",
+    "day_ago": 4,
+    "spend": 27269.35,
+    "clicks": 7065,
+    "conv": 215,
+    "revenue": 79210.31
+  },
+  {
+    "channel": "xiaohongshu",
+    "day_ago": 5,
+    "spend": 25803.13,
+    "clicks": 5940,
+    "conv": 196,
+    "revenue": 86169.04
+  },
+  {
+    "channel": "xiaohongshu",
+    "day_ago": 6,
+    "spend": 28704.85,
+    "clicks": 6557,
+    "conv": 220,
+    "revenue": 86131.91
+  },
+  {
+    "channel": "xiaohongshu",
+    "day_ago": 7,
+    "spend": 25349.03,
+    "clicks": 5218,
+    "conv": 161,
+    "revenue": 55395.49
+  },
+  {
+    "channel": "xiaohongshu",
+    "day_ago": 8,
+    "spend": 24623.67,
+    "clicks": 5461,
+    "conv": 194,
+    "revenue": 87078.79
+  },
+  {
+    "channel": "xiaohongshu",
+    "day_ago": 9,
+    "spend": 24279.49,
+    "clicks": 5757,
+    "conv": 211,
+    "revenue": 92872.62
+  },
+  {
+    "channel": "xiaohongshu",
+    "day_ago": 10,
+    "spend": 25517.45,
+    "clicks": 6417,
+    "conv": 230,
+    "revenue": 85650.85
+  },
+  {
+    "channel": "xiaohongshu",
+    "day_ago": 11,
+    "spend": 25416.46,
+    "clicks": 5749,
+    "conv": 204,
+    "revenue": 79852.08
+  },
+  {
+    "channel": "xiaohongshu",
+    "day_ago": 12,
+    "spend": 24577.98,
+    "clicks": 6695,
+    "conv": 242,
+    "revenue": 78685.8
+  },
+  {
+    "channel": "xiaohongshu",
+    "day_ago": 13,
+    "spend": 26615.45,
+    "clicks": 7207,
+    "conv": 219,
+    "revenue": 84206.9
+  },
+  {
+    "channel": "xiaohongshu",
+    "day_ago": 14,
+    "spend": 25588.21,
+    "clicks": 6466,
+    "conv": 231,
+    "revenue": 89870.5
+  },
+  {
+    "channel": "xiaohongshu",
+    "day_ago": 15,
+    "spend": 20059.93,
+    "clicks": 4343,
+    "conv": 137,
+    "revenue": 53883.04
+  },
+  {
+    "channel": "xiaohongshu",
+    "day_ago": 16,
+    "spend": 23353.8,
+    "clicks": 6454,
+    "conv": 257,
+    "revenue": 102023.12
+  },
+  {
+    "channel": "xiaohongshu",
+    "day_ago": 17,
+    "spend": 25475.69,
+    "clicks": 5977,
+    "conv": 191,
+    "revenue": 68679.24
+  },
+  {
+    "channel": "xiaohongshu",
+    "day_ago": 18,
+    "spend": 20114.91,
+    "clicks": 4843,
+    "conv": 167,
+    "revenue": 63000.91
+  },
+  {
+    "channel": "xiaohongshu",
+    "day_ago": 19,
+    "spend": 24956.55,
+    "clicks": 5114,
+    "conv": 191,
+    "revenue": 72599.83
+  },
+  {
+    "channel": "xiaohongshu",
+    "day_ago": 20,
+    "spend": 23872.09,
+    "clicks": 6291,
+    "conv": 227,
+    "revenue": 78724.92
+  },
+  {
+    "channel": "xiaohongshu",
+    "day_ago": 21,
+    "spend": 23227.22,
+    "clicks": 5910,
+    "conv": 197,
+    "revenue": 73486.23
+  },
+  {
+    "channel": "xiaohongshu",
+    "day_ago": 22,
+    "spend": 23706.89,
+    "clicks": 5053,
+    "conv": 180,
+    "revenue": 63868.99
+  },
+  {
+    "channel": "xiaohongshu",
+    "day_ago": 23,
+    "spend": 24347.46,
+    "clicks": 5106,
+    "conv": 204,
+    "revenue": 91302.81
+  },
+  {
+    "channel": "xiaohongshu",
+    "day_ago": 24,
+    "spend": 23048.64,
+    "clicks": 5530,
+    "conv": 218,
+    "revenue": 92315.65
+  },
+  {
+    "channel": "xiaohongshu",
+    "day_ago": 25,
+    "spend": 23540.26,
+    "clicks": 6221,
+    "conv": 235,
+    "revenue": 75274.74
+  },
+  {
+    "channel": "xiaohongshu",
+    "day_ago": 26,
+    "spend": 21547.8,
+    "clicks": 5123,
+    "conv": 205,
+    "revenue": 74658.04
+  },
+  {
+    "channel": "xiaohongshu",
+    "day_ago": 27,
+    "spend": 25066.37,
+    "clicks": 5338,
+    "conv": 211,
+    "revenue": 91048.27
+  },
+  {
+    "channel": "xiaohongshu",
+    "day_ago": 28,
+    "spend": 22222.99,
+    "clicks": 5697,
+    "conv": 195,
+    "revenue": 68353.09
+  },
+  {
+    "channel": "xiaohongshu",
+    "day_ago": 29,
+    "spend": 23050.77,
+    "clicks": 4765,
+    "conv": 147,
+    "revenue": 47117.2
+  },
+  {
+    "channel": "baidu",
+    "day_ago": 0,
+    "spend": 30652.39,
+    "clicks": 8327,
+    "conv": 380,
+    "revenue": 152033.54
+  },
+  {
+    "channel": "baidu",
+    "day_ago": 1,
+    "spend": 25424.59,
+    "clicks": 5707,
+    "conv": 236,
+    "revenue": 78513.88
+  },
+  {
+    "channel": "baidu",
+    "day_ago": 2,
+    "spend": 27729.2,
+    "clicks": 7452,
+    "conv": 312,
+    "revenue": 119315.77
+  },
+  {
+    "channel": "baidu",
+    "day_ago": 3,
+    "spend": 31154.97,
+    "clicks": 8128,
+    "conv": 356,
+    "revenue": 120254.86
+  },
+  {
+    "channel": "baidu",
+    "day_ago": 4,
+    "spend": 31720.75,
+    "clicks": 6837,
+    "conv": 300,
+    "revenue": 97479.58
+  },
+  {
+    "channel": "baidu",
+    "day_ago": 5,
+    "spend": 30864.85,
+    "clicks": 8192,
+    "conv": 353,
+    "revenue": 152175.94
+  },
+  {
+    "channel": "baidu",
+    "day_ago": 6,
+    "spend": 35548.28,
+    "clicks": 8006,
+    "conv": 347,
+    "revenue": 128468.48
+  },
+  {
+    "channel": "baidu",
+    "day_ago": 7,
+    "spend": 31568.47,
+    "clicks": 7937,
+    "conv": 294,
+    "revenue": 126949.88
+  },
+  {
+    "channel": "baidu",
+    "day_ago": 8,
+    "spend": 26064.26,
+    "clicks": 5399,
+    "conv": 231,
+    "revenue": 86042.7
+  },
+  {
+    "channel": "baidu",
+    "day_ago": 9,
+    "spend": 28266.67,
+    "clicks": 6996,
+    "conv": 281,
+    "revenue": 121493.31
+  },
+  {
+    "channel": "baidu",
+    "day_ago": 10,
+    "spend": 29614.73,
+    "clicks": 7511,
+    "conv": 276,
+    "revenue": 111817.43
+  },
+  {
+    "channel": "baidu",
+    "day_ago": 11,
+    "spend": 28042.06,
+    "clicks": 6315,
+    "conv": 259,
+    "revenue": 99005.64
+  },
+  {
+    "channel": "baidu",
+    "day_ago": 12,
+    "spend": 30381.04,
+    "clicks": 7386,
+    "conv": 277,
+    "revenue": 119271.06
+  },
+  {
+    "channel": "baidu",
+    "day_ago": 13,
+    "spend": 32007.64,
+    "clicks": 6595,
+    "conv": 238,
+    "revenue": 95813.41
+  },
+  {
+    "channel": "baidu",
+    "day_ago": 14,
+    "spend": 35282.7,
+    "clicks": 9476,
+    "conv": 380,
+    "revenue": 124064.21
+  },
+  {
+    "channel": "baidu",
+    "day_ago": 15,
+    "spend": 25545.82,
+    "clicks": 6233,
+    "conv": 233,
+    "revenue": 104218.47
+  },
+  {
+    "channel": "baidu",
+    "day_ago": 16,
+    "spend": 25522.29,
+    "clicks": 5736,
+    "conv": 235,
+    "revenue": 97642.49
+  },
+  {
+    "channel": "baidu",
+    "day_ago": 17,
+    "spend": 25448.71,
+    "clicks": 6567,
+    "conv": 291,
+    "revenue": 116226.65
+  },
+  {
+    "channel": "baidu",
+    "day_ago": 18,
+    "spend": 27579.25,
+    "clicks": 6219,
+    "conv": 213,
+    "revenue": 84152.09
+  },
+  {
+    "channel": "baidu",
+    "day_ago": 19,
+    "spend": 25483.12,
+    "clicks": 5327,
+    "conv": 237,
+    "revenue": 102063.31
+  },
+  {
+    "channel": "baidu",
+    "day_ago": 20,
+    "spend": 29279.63,
+    "clicks": 7272,
+    "conv": 269,
+    "revenue": 105133.86
+  },
+  {
+    "channel": "baidu",
+    "day_ago": 21,
+    "spend": 28443.24,
+    "clicks": 6367,
+    "conv": 271,
+    "revenue": 113692.49
+  },
+  {
+    "channel": "baidu",
+    "day_ago": 22,
+    "spend": 23479.0,
+    "clicks": 5737,
+    "conv": 199,
+    "revenue": 81687.17
+  },
+  {
+    "channel": "baidu",
+    "day_ago": 23,
+    "spend": 24106.65,
+    "clicks": 6625,
+    "conv": 277,
+    "revenue": 119913.49
+  },
+  {
+    "channel": "baidu",
+    "day_ago": 24,
+    "spend": 28102.59,
+    "clicks": 6160,
+    "conv": 276,
+    "revenue": 109843.49
+  },
+  {
+    "channel": "baidu",
+    "day_ago": 25,
+    "spend": 29423.46,
+    "clicks": 7886,
+    "conv": 356,
+    "revenue": 151592.74
+  },
+  {
+    "channel": "baidu",
+    "day_ago": 26,
+    "spend": 24612.19,
+    "clicks": 6062,
+    "conv": 276,
+    "revenue": 90663.11
+  },
+  {
+    "channel": "baidu",
+    "day_ago": 27,
+    "spend": 30353.2,
+    "clicks": 7281,
+    "conv": 255,
+    "revenue": 95203.66
+  },
+  {
+    "channel": "baidu",
+    "day_ago": 28,
+    "spend": 26134.96,
+    "clicks": 7189,
+    "conv": 271,
+    "revenue": 121802.0
+  },
+  {
+    "channel": "baidu",
+    "day_ago": 29,
+    "spend": 25095.28,
+    "clicks": 6663,
+    "conv": 252,
+    "revenue": 93883.88
+  },
+  {
+    "channel": "google",
+    "day_ago": 0,
+    "spend": 37326.72,
+    "clicks": 8508,
+    "conv": 261,
+    "revenue": 86463.83
+  },
+  {
+    "channel": "google",
+    "day_ago": 1,
+    "spend": 29148.95,
+    "clicks": 6225,
+    "conv": 227,
+    "revenue": 99626.08
+  },
+  {
+    "channel": "google",
+    "day_ago": 2,
+    "spend": 31793.79,
+    "clicks": 6747,
+    "conv": 240,
+    "revenue": 107728.45
+  },
+  {
+    "channel": "google",
+    "day_ago": 3,
+    "spend": 28630.77,
+    "clicks": 5959,
+    "conv": 227,
+    "revenue": 90200.84
+  },
+  {
+    "channel": "google",
+    "day_ago": 4,
+    "spend": 31612.4,
+    "clicks": 7150,
+    "conv": 269,
+    "revenue": 117652.29
+  },
+  {
+    "channel": "google",
+    "day_ago": 5,
+    "spend": 29056.94,
+    "clicks": 7993,
+    "conv": 242,
+    "revenue": 92870.44
+  },
+  {
+    "channel": "google",
+    "day_ago": 6,
+    "spend": 35531.36,
+    "clicks": 9173,
+    "conv": 275,
+    "revenue": 93516.39
+  },
+  {
+    "channel": "google",
+    "day_ago": 7,
+    "spend": 36970.89,
+    "clicks": 7744,
+    "conv": 285,
+    "revenue": 102790.11
+  },
+  {
+    "channel": "google",
+    "day_ago": 8,
+    "spend": 32754.26,
+    "clicks": 6907,
+    "conv": 209,
+    "revenue": 74970.28
+  },
+  {
+    "channel": "google",
+    "day_ago": 9,
+    "spend": 26883.09,
+    "clicks": 5896,
+    "conv": 207,
+    "revenue": 72735.91
+  },
+  {
+    "channel": "google",
+    "day_ago": 10,
+    "spend": 33876.91,
+    "clicks": 7361,
+    "conv": 211,
+    "revenue": 88014.26
+  },
+  {
+    "channel": "google",
+    "day_ago": 11,
+    "spend": 29793.81,
+    "clicks": 6800,
+    "conv": 251,
+    "revenue": 87307.96
+  },
+  {
+    "channel": "google",
+    "day_ago": 12,
+    "spend": 28380.51,
+    "clicks": 7122,
+    "conv": 223,
+    "revenue": 97813.3
+  },
+  {
+    "channel": "google",
+    "day_ago": 13,
+    "spend": 34947.09,
+    "clicks": 7032,
+    "conv": 223,
+    "revenue": 96788.03
+  },
+  {
+    "channel": "google",
+    "day_ago": 14,
+    "spend": 30161.98,
+    "clicks": 8072,
+    "conv": 297,
+    "revenue": 122272.94
+  },
+  {
+    "channel": "google",
+    "day_ago": 15,
+    "spend": 25632.95,
+    "clicks": 5751,
+    "conv": 208,
+    "revenue": 75026.52
+  },
+  {
+    "channel": "google",
+    "day_ago": 16,
+    "spend": 30501.09,
+    "clicks": 6121,
+    "conv": 212,
+    "revenue": 82634.28
+  },
+  {
+    "channel": "google",
+    "day_ago": 17,
+    "spend": 28523.26,
+    "clicks": 6521,
+    "conv": 196,
+    "revenue": 64275.28
+  },
+  {
+    "channel": "google",
+    "day_ago": 18,
+    "spend": 28736.38,
+    "clicks": 7839,
+    "conv": 269,
+    "revenue": 97698.59
+  },
+  {
+    "channel": "google",
+    "day_ago": 19,
+    "spend": 25820.07,
+    "clicks": 6425,
+    "conv": 247,
+    "revenue": 80739.82
+  },
+  {
+    "channel": "google",
+    "day_ago": 20,
+    "spend": 32320.55,
+    "clicks": 8702,
+    "conv": 297,
+    "revenue": 110082.83
+  },
+  {
+    "channel": "google",
+    "day_ago": 21,
+    "spend": 34520.71,
+    "clicks": 8214,
+    "conv": 287,
+    "revenue": 108579.88
+  },
+  {
+    "channel": "google",
+    "day_ago": 22,
+    "spend": 28216.48,
+    "clicks": 6551,
+    "conv": 247,
+    "revenue": 99989.71
+  },
+  {
+    "channel": "google",
+    "day_ago": 23,
+    "spend": 28025.51,
+    "clicks": 7389,
+    "conv": 283,
+    "revenue": 112613.65
+  },
+  {
+    "channel": "google",
+    "day_ago": 24,
+    "spend": 31823.43,
+    "clicks": 7424,
+    "conv": 236,
+    "revenue": 79371.96
+  },
+  {
+    "channel": "google",
+    "day_ago": 25,
+    "spend": 24784.68,
+    "clicks": 6294,
+    "conv": 214,
+    "revenue": 87421.75
+  },
+  {
+    "channel": "google",
+    "day_ago": 26,
+    "spend": 31293.57,
+    "clicks": 6426,
+    "conv": 204,
+    "revenue": 78410.17
+  },
+  {
+    "channel": "google",
+    "day_ago": 27,
+    "spend": 33830.34,
+    "clicks": 7983,
+    "conv": 263,
+    "revenue": 108921.22
+  },
+  {
+    "channel": "google",
+    "day_ago": 28,
+    "spend": 27844.19,
+    "clicks": 7149,
+    "conv": 219,
+    "revenue": 97123.09
+  },
+  {
+    "channel": "google",
+    "day_ago": 29,
+    "spend": 27518.71,
+    "clicks": 6327,
+    "conv": 201,
+    "revenue": 72543.93
+  },
+  {
+    "channel": "meta",
+    "day_ago": 0,
+    "spend": 26371.67,
+    "clicks": 6945,
+    "conv": 195,
+    "revenue": 69116.5
+  },
+  {
+    "channel": "meta",
+    "day_ago": 1,
+    "spend": 28845.02,
+    "clicks": 7967,
+    "conv": 222,
+    "revenue": 75918.56
+  },
+  {
+    "channel": "meta",
+    "day_ago": 2,
+    "spend": 23222.68,
+    "clicks": 5393,
+    "conv": 160,
+    "revenue": 65287.21
+  },
+  {
+    "channel": "meta",
+    "day_ago": 3,
+    "spend": 29627.62,
+    "clicks": 7358,
+    "conv": 236,
+    "revenue": 88705.21
+  },
+  {
+    "channel": "meta",
+    "day_ago": 4,
+    "spend": 29684.16,
+    "clicks": 7827,
+    "conv": 280,
+    "revenue": 93515.17
+  },
+  {
+    "channel": "meta",
+    "day_ago": 5,
+    "spend": 23265.45,
+    "clicks": 5571,
+    "conv": 179,
+    "revenue": 61127.13
+  },
+  {
+    "channel": "meta",
+    "day_ago": 6,
+    "spend": 30415.82,
+    "clicks": 6212,
+    "conv": 180,
+    "revenue": 62944.1
+  },
+  {
+    "channel": "meta",
+    "day_ago": 7,
+    "spend": 25746.33,
+    "clicks": 6639,
+    "conv": 219,
+    "revenue": 71285.76
+  },
+  {
+    "channel": "meta",
+    "day_ago": 8,
+    "spend": 28474.44,
+    "clicks": 5723,
+    "conv": 166,
+    "revenue": 70430.71
+  },
+  {
+    "channel": "meta",
+    "day_ago": 9,
+    "spend": 27748.75,
+    "clicks": 7201,
+    "conv": 251,
+    "revenue": 88695.91
+  },
+  {
+    "channel": "meta",
+    "day_ago": 10,
+    "spend": 22772.46,
+    "clicks": 4664,
+    "conv": 161,
+    "revenue": 68760.08
+  },
+  {
+    "channel": "meta",
+    "day_ago": 11,
+    "spend": 27764.26,
+    "clicks": 7620,
+    "conv": 274,
+    "revenue": 96647.62
+  },
+  {
+    "channel": "meta",
+    "day_ago": 12,
+    "spend": 24384.62,
+    "clicks": 5694,
+    "conv": 162,
+    "revenue": 55397.65
+  },
+  {
+    "channel": "meta",
+    "day_ago": 13,
+    "spend": 29225.22,
+    "clicks": 6787,
+    "conv": 203,
+    "revenue": 70059.68
+  },
+  {
+    "channel": "meta",
+    "day_ago": 14,
+    "spend": 27929.43,
+    "clicks": 6195,
+    "conv": 222,
+    "revenue": 74116.66
+  },
+  {
+    "channel": "meta",
+    "day_ago": 15,
+    "spend": 25668.85,
+    "clicks": 6240,
+    "conv": 218,
+    "revenue": 91202.93
+  },
+  {
+    "channel": "meta",
+    "day_ago": 16,
+    "spend": 25107.12,
+    "clicks": 5852,
+    "conv": 208,
+    "revenue": 89408.65
+  },
+  {
+    "channel": "meta",
+    "day_ago": 17,
+    "spend": 26801.61,
+    "clicks": 5523,
+    "conv": 164,
+    "revenue": 61492.6
+  },
+  {
+    "channel": "meta",
+    "day_ago": 18,
+    "spend": 24256.31,
+    "clicks": 5140,
+    "conv": 143,
+    "revenue": 46991.02
+  },
+  {
+    "channel": "meta",
+    "day_ago": 19,
+    "spend": 24096.82,
+    "clicks": 5262,
+    "conv": 145,
+    "revenue": 60227.15
+  },
+  {
+    "channel": "meta",
+    "day_ago": 20,
+    "spend": 29917.81,
+    "clicks": 6986,
+    "conv": 232,
+    "revenue": 79340.12
+  },
+  {
+    "channel": "meta",
+    "day_ago": 21,
+    "spend": 30513.88,
+    "clicks": 7933,
+    "conv": 247,
+    "revenue": 99643.7
+  },
+  {
+    "channel": "meta",
+    "day_ago": 22,
+    "spend": 23319.37,
+    "clicks": 5559,
+    "conv": 170,
+    "revenue": 62892.95
+  },
+  {
+    "channel": "meta",
+    "day_ago": 23,
+    "spend": 26365.92,
+    "clicks": 5864,
+    "conv": 176,
+    "revenue": 66299.93
+  },
+  {
+    "channel": "meta",
+    "day_ago": 24,
+    "spend": 23986.55,
+    "clicks": 5709,
+    "conv": 199,
+    "revenue": 75184.74
+  },
+  {
+    "channel": "meta",
+    "day_ago": 25,
+    "spend": 25236.89,
+    "clicks": 6508,
+    "conv": 212,
+    "revenue": 83139.03
+  },
+  {
+    "channel": "meta",
+    "day_ago": 26,
+    "spend": 25947.16,
+    "clicks": 6576,
+    "conv": 213,
+    "revenue": 83749.44
+  },
+  {
+    "channel": "meta",
+    "day_ago": 27,
+    "spend": 29771.3,
+    "clicks": 6445,
+    "conv": 204,
+    "revenue": 88041.15
+  },
+  {
+    "channel": "meta",
+    "day_ago": 28,
+    "spend": 27750.56,
+    "clicks": 5782,
+    "conv": 162,
+    "revenue": 52449.11
+  },
+  {
+    "channel": "meta",
+    "day_ago": 29,
+    "spend": 27146.97,
+    "clicks": 6098,
+    "conv": 200,
+    "revenue": 78644.25
+  }
+]

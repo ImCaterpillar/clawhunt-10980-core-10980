@@ -1,0 +1,24 @@
+{
+  "problem_id": 10980,
+  "scenario_id": "#02162",
+  "scenario_key": "ad-delivery-attribution-02162",
+  "scenario_name": "广告投放 · 跨渠道多触点归因与预算沙盘",
+  "task_type": "B1 Visual Coding 数据看板",
+  "difficulty": "hard",
+  "product_name": "AdPulse 媒介归因驾驶舱",
+  "unique_features": {
+    "theme": "深色午夜蓝驾驶舱 (#0B1020) + 霓虹青 (#22D3EE) / 靛蓝 (#818CF8) 强调色",
+    "layout_signature": "顶部时间窗口(7/14/30天)+6渠道Chip+CSV导出；4 KPI 条；左归因ROAS条形图与模型漂移洞察/右预算沙盘(6滑块+重置)；下排渠道明细表(点击打开旅程抽屉)+7x24热力图；底排日度趋势十字线与36条素材疲劳雷达",
+    "exclusive_domain_mechanics": [
+      "last_click / linear / time_decay(7d半衰) / Markov 一阶移除效应(全概率方程迭代至 1e-12)",
+      "总预算守恒的 r^γ 渠道异质弹性边际递减沙盘（gamma: 千川0.88 腾讯0.90 小红书0.92 百度0.80 Google0.86 Meta0.85）",
+      "素材疲劳双窗口规则：CTR衰减 >=25% 且近7天频次 >=3.0 判高疲劳，0.12~0.25 判中度疲劳"
+    ],
+    "synthetic_seed": 202612162,
+    "channel_set": ["ocean", "tencent", "xiaohongshu", "baidu", "google", "meta"],
+    "campaign_count": 12,
+    "creative_count": 36,
+    "journey_count": 1800
+  },
+  "declaration": "本作品为订单 #10980（客户场景 #02162 广告投放·Visual Coding 数据看板·困难）专属原创设计与实现，主题、数据种子、归因口径与视觉布局均为本题独立定制，不与其它订单复用。"
+}

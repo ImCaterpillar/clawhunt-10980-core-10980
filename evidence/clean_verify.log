@@ -1,0 +1,42 @@
+Local HTTP server started at http://127.0.0.1:44122/ (root: D:\clawhunt-work\build_10980\repo\02_reference_solution)
+[V01] True  body bg=rgb(11, 16, 32), card bg=rgb(19, 27, 47), kpi gradient=linear-gradient(160deg, rgba(2
+[V02] True  KPI positions [(118, '¥138.2万'), (116, '¥437.2万'), (116, '3.16x'), (116, '¥168.1')]
+[V03] True  documentElement.scrollWidth=1280 (viewport 1280)
+[V04] True  card border-radius min=12, count=10
+[V05] True  chips=6, distinct dot colors=6
+[V06] True  attr bars=6, heatmap cells=168, trend lines=6
+[V07] True  badge colors high/mid/healthy = ['rgb(251, 113, 133)', 'rgb(251, 191, 36)', 'rgb(52, 211, 153)']
+[V08] True  footer contains 合成模拟数据 & MIT License
+Saved screenshot evidence/01_overview_7d_lastclick.png
+[F01] True  days=14, 近 14 天 · 日度实际消耗走势（数据点 14 个）, spend14=2746478.07 vs py 2746478.07
+[F02] True  window hours=720, revenue 14d=8669722.96 -> 30d=18887518.49
+[F03] True  active=['ocean', 'tencent', 'xiaohongshu', 'baidu', 'google'], revenue=18465378.72 vs py=18465378.72
+[F04] True  attempted remove last channel 'google', active remained ['google']
+[F05] True  label=线性分摊, roas 2.77x->3.15x, insight changed=True
+[F06] True  active model=time_decay, roas 3.15x->3.12x, bars=6
+[F07] True  label=Markov 移除效应, removal sum=1.9249, insight has 基准转化概率
+Saved screenshot evidence/02_markov_model_insight.png
+[F08] True  predRev=4317880.52, totalBudget conserved diff=0.00e+00
+Saved screenshot evidence/03_budget_simulator_adjusted.png
+[F09] True  deltas=[0, 0, 0, 0, 0, 0], incrementalRevenue=0
+[F10] True  heatmap tooltip with CVR: 📍 近7天 D-5 · 时段 06:00–07:00 ｜ 转化率 CVR 2.19% ｜ 消耗 ¥2,380 ｜ 转化 11 次 ｜ 收入 ¥4,210
+[F11] True  tooltip=📍 近7天 D-3 · 时段 23:00–00:00 ｜ 转化率 CVR 3.24% ｜ 消耗 ¥7,521 ｜ 转化 52 次 ｜ 收入 ¥18,626
+[F12] True  crosshair visibility=visible, text=📅 D-3（消耗）：Goog ¥2.9万 ｜ 巨量千川 ¥4.8万 ｜ 腾讯广告 ¥3.4万 ｜ 小红书 ¥2.5万 ｜ 百度营销 ¥3.1万 ｜ Meta ¥
+[F13] True  high fatigue filtered count=10
+[F14] True  ocean+high items=2, all ocean=True
+Saved screenshot evidence/04_journey_drawer.png
+[F15] True  drawer opened=True, journeys=6, closed by Esc=True
+Saved screenshot evidence/05_heatmap_trend_fatigue.png
+[F16] True  CSV rows=6 data rows, header cols=10
+[Q01] True  model=last_click, total UI=4371732.2800 vs Py=4371732.2800, max rel err=0.00e+00
+[Q02] True  model=linear, total UI=4371732.2800 vs Py=4371732.2800, max rel err=0.00e+00
+[Q03] True  model=time_decay, total UI=4371732.2800 vs Py=4371732.2800, max rel err=1.43e-16
+[Q04] True  Markov baseProb UI=0.3503836317 vs Py=0.3503836317, max rev rel err=5.61e-16
+[Q05] True  active=['ocean', 'tencent', 'xiaohongshu', 'baidu'], journeys=736 vs py=736, exact_id_set_match=True, ch_filter_ok=True, orig_window_ok=True, rev_match=True
+[Q06] True  max journey weight sum error=2.22e-16, weighted rev sum diff=2.79e-09
+[Q07] True  budget sum diff=0.00e+00, pred UI=7843106.3033 vs formula=7843106.3033
+[Q08] True  DOM fatigue counts={'high': 10, 'mid': 9, 'healthy': 17} vs Python={'high': 10, 'mid': 9, 'healthy': 17}, badge='高疲劳素材 10 条'
+Console errors (0): []
+Page errors (0): []
+Saved screenshot evidence/06_rubric_score_report.png
+SUMMARY: 32/32 rubric True, console_errors=0, page_errors=0

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "ocean",
+    "name": "巨量千川",
+    "color": "#22D3EE",
+    "alpha": 0.76,
+    "base_daily": 42000,
+    "cvr_bias": 1.15
+  },
+  {
+    "id": "tencent",
+    "name": "腾讯广告",
+    "color": "#818CF8",
+    "alpha": 0.81,
+    "base_daily": 31000,
+    "cvr_bias": 0.95
+  },
+  {
+    "id": "xiaohongshu",
+    "name": "小红书",
+    "color": "#FB7185",
+    "alpha": 0.84,
+    "base_daily": 22000,
+    "cvr_bias": 1.08
+  },
+  {
+    "id": "baidu",
+    "name": "百度营销",
+    "color": "#38BDF8",
+    "alpha": 0.72,
+    "base_daily": 26000,
+    "cvr_bias": 1.22
+  },
+  {
+    "id": "google",
+    "name": "Google Ads",
+    "color": "#34D399",
+    "alpha": 0.79,
+    "base_daily": 28000,
+    "cvr_bias": 1.02
+  },
+  {
+    "id": "meta",
+    "name": "Meta Ads",
+    "color": "#FBBF24",
+    "alpha": 0.78,
+    "base_daily": 24000,
+    "cvr_bias": 0.97
+  }
+]

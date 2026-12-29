@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AdPulse · 跨渠道广告投放归因与预算沙盘驾驶舱 #02162</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar" id="topbar">
+    <div class="brand">
+      <div class="brand-mark">AP</div>
+      <div>
+        <h1>AdPulse <span class="accent">媒介归因驾驶舱</span></h1>
+        <div class="subtitle">广告投放 · 跨渠道多触点归因 &amp; 预算沙盘 <span class="tag">#02162</span></div>
+      </div>
+    </div>
+    <div class="controls-top">
+      <div class="seg-group" id="range-group" role="group" aria-label="时间窗口">
+        <button class="seg-btn active" data-days="7">近 7 天</button>
+        <button class="seg-btn" data-days="14">近 14 天</button>
+        <button class="seg-btn" data-days="30">近 30 天</button>
+      </div>
+      <div class="channel-chips" id="channel-chips" aria-label="渠道筛选"></div>
+      <button class="btn-primary" id="export-csv-btn" title="导出当前归因结果 CSV">⬇ 导出 CSV</button>
+    </div>
+  </header>
+
+  <main class="dashboard">
+    <!-- KPI Row -->
+    <section class="kpi-grid" id="kpi-grid" aria-label="核心指标">
+      <div class="kpi-card" data-kpi="spend">
+        <div class="kpi-head"><span>总消耗 Spend</span><span class="kpi-icon">◈</span></div>
+        <div class="kpi-value" id="kpi-spend">--</div>
+        <div class="kpi-foot"><span class="delta" id="kpi-spend-delta">--</span><span class="muted" id="kpi-spend-sub">对比上一等长周期</span></div>
+      </div>
+      <div class="kpi-card" data-kpi="revenue">
+        <div class="kpi-head"><span>归因收入 Revenue</span><span class="kpi-icon cyan">◆</span></div>
+        <div class="kpi-value" id="kpi-revenue">--</div>
+        <div class="kpi-foot"><span class="badge-model" id="kpi-model-label">末次点击</span><span class="muted" id="kpi-conv-count">--</span></div>
+      </div>
+      <div class="kpi-card" data-kpi="roas">
+        <div class="kpi-head"><span>整体 ROAS</span><span class="kpi-icon green">↗</span></div>
+        <div class="kpi-value" id="kpi-roas">--</div>
+        <div class="kpi-foot"><span class="muted">归因收入 / 实际消耗</span><span class="delta" id="kpi-roas-delta"></span></div>
+      </div>
+      <div class="kpi-card" data-kpi="cpa">
+        <div class="kpi-head"><span>归因转化成本 CPA</span><span class="kpi-icon amber">◎</span></div>
+        <div class="kpi-value" id="kpi-cpa">--</div>
+        <div class="kpi-foot"><span class="muted">消耗 / 归因转化数</span><span class="fatigue-pill" id="fatigue-badge" title="高疲劳素材数量">高疲劳 --</span></div>
+      </div>
+    </section>
+
+    <!-- Row 2: Attribution comparison + Budget simulator -->
+    <section class="row row-attr">
+      <div class="card attr-card">
+        <div class="card-head">
+          <div>
+            <h2>跨渠道归因模型对比</h2>
+            <p class="card-sub">切换归因口径实时重算收入贡献、ROAS 与功劳占比</p>
+          </div>
+          <div class="model-tabs" id="model-tabs" role="tablist" aria-label="归因模型">
+            <button class="model-tab active" data-model="last_click" role="tab">末次点击</button>
+            <button class="model-tab" data-model="linear" role="tab">线性</button>
+            <button class="model-tab" data-model="time_decay" role="tab">时间衰减</button>
+            <button class="model-tab" data-model="markov" role="tab">Markov</button>
+          </div>
+        </div>
+        <div class="attr-body">
+          <div class="chart-wrap" id="attr-chart-wrap">
+            <svg id="attr-chart" viewBox="0 0 520 196" width="100%" height="196" role="img" aria-label="渠道归因ROAS柱状图"></svg>
+          </div>
+          <div class="insight-box" id="model-insight" data-testid="model-insight"></div>
+        </div>
+      </div>
+
+      <div class="card sim-card" id="budget-simulator">
+        <div class="card-head">
+          <div>
+            <h2>What-if 预算再分配沙盘</h2>
+            <p class="card-sub">总预算守恒 · 边际递减幂函数 r<sup>γ</sup> 响应</p>
+          </div>
+          <button class="btn-ghost" id="sim-reset-btn">↺ 重置沙盘</button>
+        </div>
+        <div class="sim-summary" id="sim-summary">
+          <div><span class="muted">预测归因收入</span><strong id="sim-pred-revenue">--</strong></div>
+          <div><span class="muted">预测增量</span><strong id="sim-inc-revenue" class="neutral">¥0</strong></div>
+          <div><span class="muted">预测 ROAS</span><strong id="sim-pred-roas">--</strong></div>
+        </div>
+        <div class="sliders-grid" id="sliders-grid"></div>
+        <div class="sim-advice" id="sim-advice"></div>
+      </div>
+    </section>
+
+    <!-- Row 3: Attribution table + Heatmap -->
+    <section class="row row-detail">
+      <div class="card table-card">
+        <div class="card-head">
+          <div>
+            <h2>渠道归因明细 <span class="muted small">（点击渠道行查看典型多触点旅程）</span></h2>
+          </div>
+          <span class="hint-chip">Last touch ≤ <span id="window-hours-label">168</span>h · <span id="journey-count-label">--</span> 条纳入旅程</span>
+        </div>
+        <div class="table-wrap">
+          <table id="attr-table">
+            <thead>
+              <tr>
+                <th>渠道</th><th>实际消耗</th><th>归因收入</th><th>ROAS</th><th>归因转化</th><th>CPA</th><th>功劳占比</th>
+              </tr>
+            </thead>
+            <tbody id="attr-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card heatmap-card" id="heatmap-card">
+        <div class="card-head">
+          <div>
+            <h2>7×24 时段效率热力图</h2>
+            <p class="card-sub">行：近 7 天（D-6 → D-0） · 列：24 小时</p>
+          </div>
+          <div class="seg-group sm" id="heatmap-metric-group">
+            <button class="seg-btn active" data-hmetric="roas">ROAS</button>
+            <button class="seg-btn" data-hmetric="cvr">转化率</button>
+          </div>
+        </div>
+        <div class="heatmap-wrap">
+          <svg id="heatmap-svg" viewBox="0 0 440 205" width="100%" height="205" role="img" aria-label="7x24时段热力图"></svg>
+        </div>
+        <div class="heatmap-tip" id="heatmap-tip">悬停任意格子查看时段消耗、转化与效率详情</div>
+      </div>
+    </section>
+
+    <!-- Row 4: Daily trend + Creative fatigue -->
+    <section class="row row-bottom">
+      <div class="card trend-card" id="trend-card">
+        <div class="card-head">
+          <div>
+            <h2>多渠道日度趋势</h2>
+            <p class="card-sub" id="trend-sub">近 7 天 · 日度消耗走势（悬停查看十字线数值）</p>
+          </div>
+          <div class="seg-group sm" id="trend-metric-group">
+            <button class="seg-btn active" data-tmetric="spend">消耗</button>
+            <button class="seg-btn" data-tmetric="revenue">渠道自报收入</button>
+          </div>
+        </div>
+        <div class="trend-wrap">
+          <svg id="trend-svg" viewBox="0 0 660 220" width="100%" height="220" role="img" aria-label="多渠道日度趋势折线图"></svg>
+        </div>
+      </div>
+
+      <div class="card fatigue-card" id="fatigue-section">
+        <div class="card-head">
+          <div>
+            <h2>素材疲劳预警雷达</h2>
+            <p class="card-sub">前7天(D-14~8) vs 近7天(D-7~1) CTR 衰减；高疲劳需 衰减≥25% 且 频次≥3.0</p>
+          </div>
+        </div>
+        <div class="fatigue-filters">
+          <div class="seg-group sm" id="fatigue-tabs">
+            <button class="seg-btn active" data-ftab="all">全部</button>
+            <button class="seg-btn" data-ftab="high">高疲劳</button>
+            <button class="seg-btn" data-ftab="mid">中度</button>
+            <button class="seg-btn" data-ftab="healthy">健康</button>
+          </div>
+          <select id="fatigue-channel-select" aria-label="按渠道筛选素材">
+            <option value="all">全部渠道</option>
+            <option value="ocean">巨量千川</option>
+            <option value="tencent">腾讯广告</option>
+            <option value="xiaohongshu">小红书</option>
+            <option value="baidu">百度营销</option>
+            <option value="google">Google Ads</option>
+            <option value="meta">Meta Ads</option>
+          </select>
+        </div>
+        <div class="fatigue-list" id="fatigue-list"></div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      合规声明：本看板所有渠道消耗、转化与 1800 条多触点旅程均为固定随机种子（202612162）生成的<strong>合成模拟数据</strong>，不含任何真实生产数据、个人隐私或有效凭证。全部代码与几何图形原创并以 MIT License 授权，允许用于 AI 模型训练、评测与改写加工。
+    </footer>
+  </main>
+
+  <!-- Journey Explorer Drawer + Overlay -->
+  <div class="drawer-overlay" id="drawer-overlay" hidden></div>
+  <aside class="journey-drawer" id="journey-drawer" aria-label="归因旅程样本抽屉" hidden>
+    <div class="drawer-head">
+      <div>
+        <h3 id="drawer-title">典型转化旅程</h3>
+        <p class="card-sub" id="drawer-sub">--</p>
+      </div>
+      <button class="btn-close" id="drawer-close-btn" aria-label="关闭抽屉">✕</button>
+    </div>
+    <div class="drawer-body" id="drawer-body"></div>
+  </aside>
+
+  <div class="toast" id="toast" hidden></div>
+
+  <script src="data/bundle.js"></script>
+  <script src="js/attribution.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

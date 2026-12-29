@@ -1,0 +1,98 @@
+[
+  {
+    "id": "C101",
+    "channel": "ocean",
+    "name": "千川·双十二返场爆品直播间",
+    "type": "直播带货",
+    "status": "running",
+    "daily_budget": 18500
+  },
+  {
+    "id": "C102",
+    "channel": "ocean",
+    "name": "千川·新品精华短视频种草",
+    "type": "短视频引流",
+    "status": "running",
+    "daily_budget": 23500
+  },
+  {
+    "id": "C201",
+    "channel": "tencent",
+    "name": "腾讯·朋友圈高净值人群定向",
+    "type": "朋友圈信息流",
+    "status": "running",
+    "daily_budget": 16500
+  },
+  {
+    "id": "C202",
+    "channel": "tencent",
+    "name": "腾讯·视频号原生达人联投",
+    "type": "视频号加热",
+    "status": "running",
+    "daily_budget": 14500
+  },
+  {
+    "id": "C301",
+    "channel": "xiaohongshu",
+    "name": "小红书·抗老成分测评合集",
+    "type": "笔记种草",
+    "status": "running",
+    "daily_budget": 12000
+  },
+  {
+    "id": "C302",
+    "channel": "xiaohongshu",
+    "name": "小红书·搜索词拦截计划",
+    "type": "搜索推广",
+    "status": "running",
+    "daily_budget": 10000
+  },
+  {
+    "id": "C401",
+    "channel": "baidu",
+    "name": "百度·品牌专区核心词守护",
+    "type": "品牌搜索",
+    "status": "running",
+    "daily_budget": 14000
+  },
+  {
+    "id": "C402",
+    "channel": "baidu",
+    "name": "百度·功效词信息流拓展",
+    "type": "信息流拓展",
+    "status": "paused",
+    "daily_budget": 12000
+  },
+  {
+    "id": "C501",
+    "channel": "google",
+    "name": "Google·PMax 智能效果最大化",
+    "type": "Performance Max",
+    "status": "running",
+    "daily_budget": 15500
+  },
+  {
+    "id": "C502",
+    "channel": "google",
+    "name": "Google·品牌词精确匹配",
+    "type": "品牌搜索",
+    "status": "running",
+    "daily_budget": 12500
+  },
+  {
+    "id": "C601",
+    "channel": "meta",
+    "name": "Meta·Reels 欧美黑五再营销",
+    "type": "再营销",
+    "status": "running",
+    "daily_budget": 13000
+  },
+  {
+    "id": "C602",
+    "channel": "meta",
+    "name": "Meta·Lookalike 3% 拓新",
+    "type": "相似人群拓新",
+    "status": "running",
+    "daily_budget": 11000
+  }
+]

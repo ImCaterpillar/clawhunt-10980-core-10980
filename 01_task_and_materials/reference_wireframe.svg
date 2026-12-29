@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" font-family="sans-serif">
+  <rect width="1280" height="800" fill="#0B1020"/>
+  <rect x="24" y="16" width="1232" height="52" rx="10" fill="#131B2F" stroke="#24314F"/>
+  <text x="42" y="48" fill="#22D3EE" font-size="20" font-weight="bold">AdPulse · 跨渠道广告投放归因驾驶舱 (参考布局线框 #02162)</text>
+  <rect x="760" y="28" width="110" height="28" rx="14" fill="#1E2A47"/><text x="778" y="47" fill="#E2E8F0" font-size="12">近7天 14天 30天</text>
+  <rect x="885" y="28" width="355" height="28" rx="14" fill="#1E2A47"/><text x="902" y="47" fill="#22D3EE" font-size="12">渠道筛选 Chips: 千川 | 腾讯 | 小红书 | 百度 | Google | Meta</text>
+
+  <!-- KPI cards -->
+  <g fill="#131B2F" stroke="#24314F">
+    <rect x="24" y="80" width="296" height="88" rx="10"/>
+    <rect x="336" y="80" width="296" height="88" rx="10"/>
+    <rect x="648" y="80" width="296" height="88" rx="10"/>
+    <rect x="960" y="80" width="296" height="88" rx="10"/>
+  </g>
+  <g fill="#94A3B8" font-size="13">
+    <text x="42" y="106">总消耗 Spend</text><text x="354" y="106">归因收入 Revenue</text>
+    <text x="666" y="106">ROAS</text><text x="978" y="106">转化成本 CPA</text>
+  </g>
+  <g fill="#F8FAFC" font-size="26" font-weight="bold">
+    <text x="42" y="145">¥1,482,600</text><text x="354" y="145">¥5,916,400</text>
+    <text x="666" y="145">3.99x</text><text x="978" y="145">¥82.4</text>
+  </g>
+
+  <!-- Attribution model bar + chart/table -->
+  <rect x="24" y="180" width="1232" height="40" rx="8" fill="#131B2F" stroke="#24314F"/>
+  <text x="42" y="205" fill="#E2E8F0" font-size="13">归因模型切换：[末次点击] [线性] [时间衰减(7d)] [Markov 移除效应]</text>
+
+  <rect x="24" y="232" width="480" height="270" rx="10" fill="#131B2F" stroke="#24314F"/>
+  <text x="42" y="258" fill="#E2E8F0" font-size="14" font-weight="bold">渠道归因 ROAS 对比 (SVG 柱状/条形图)</text>
+  <g fill="#22D3EE" opacity="0.85">
+    <rect x="60" y="280" width="42" height="190" rx="4"/><rect x="126" y="300" width="42" height="170" rx="4" fill="#818CF8"/>
+    <rect x="192" y="265" width="42" height="205" rx="4" fill="#FB7185"/><rect x="258" y="315" width="42" height="155" rx="4" fill="#38BDF8"/>
+    <rect x="324" y="292" width="42" height="178" rx="4" fill="#34D399"/><rect x="390" y="310" width="42" height="160" rx="4" fill="#FBBF24"/>
+  </g>
+
+  <rect x="516" y="232" width="740" height="270" rx="10" fill="#131B2F" stroke="#24314F"/>
+  <text x="534" y="258" fill="#E2E8F0" font-size="14" font-weight="bold">渠道归因明细表 (点击行打开旅程抽屉 · 含 CSV 导出)</text>
+  <g stroke="#24314F"><line x1="534" y1="278" x2="1238" y2="278"/><line x1="534" y1="312" x2="1238" y2="312"/><line x1="534" y1="346" x2="1238" y2="346"/><line x1="534" y1="380" x2="1238" y2="380"/></g>
+
+  <rect x="24" y="514" width="480" height="220" rx="10" fill="#131B2F" stroke="#24314F"/>
+  <text x="42" y="540" fill="#E2E8F0" font-size="14" font-weight="bold">What-if 预算沙盘 (6 滑块 -50%~+50% + 重置)</text>
+
+  <rect x="516" y="514" width="356" height="220" rx="10" fill="#131B2F" stroke="#24314F"/>
+  <text x="534" y="540" fill="#E2E8F0" font-size="14" font-weight="bold">7x24 时段效率热力图 (ROAS / CVR)</text>
+
+  <rect x="884" y="514" width="372" height="220" rx="10" fill="#131B2F" stroke="#24314F"/>
+  <text x="902" y="540" fill="#E2E8F0" font-size="14" font-weight="bold">素材疲劳预警 + 日度趋势</text>
+</svg>
